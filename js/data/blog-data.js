@@ -11,7 +11,7 @@ window.BWBPOSTS = [
     title: 'The Fade, Decoded: A Glossary of Every Fade You Will Hear in a Barbershop',
     category: 'Hair & Style',
     excerpt: 'Low, mid, high, skin, drop, burst — six fades, six different looks. Know the vocabulary before you sit down.',
-    image: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80',
     author: 'Marcus Reed',
     authorRole: 'Master Barber · Founder',
     date: 'June 18, 2026',
@@ -41,7 +41,7 @@ window.BWBPOSTS = [
     title: 'Why the Hot-Towel Shave Still Beats Every At-Home Shave',
     category: 'Shaving',
     excerpt: 'Steam softens the hair, oil protects the skin, and a straight razor does the rest. Here is the ritual, step by step.',
-    image: 'https://images.unsplash.com/photo-1635273051932-7e4b6f6c9b6d?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/shave-balm.jpg',
     author: 'Marcus Reed',
     authorRole: 'Master Barber · Founder',
     date: 'June 2, 2026',
@@ -64,7 +64,7 @@ window.BWBPOSTS = [
     title: 'The First 90 Days of Beard Growth: What to Expect (and When to Trim)',
     category: 'Beard & Grooming',
     excerpt: 'Itchy month, awkward month, promising month. A week-by-week map of what growing a beard actually feels like.',
-    image: 'https://images.unsplash.com/photo-1618077360395-f3068be8e001?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/beard-trim.jpg',
     author: 'Jonas Kim',
     authorRole: 'Grooming Specialist',
     date: 'May 20, 2026',
@@ -93,7 +93,7 @@ window.BWBPOSTS = [
     title: 'The Best Haircuts for Your Face Shape in 2026',
     category: 'Hair & Style',
     excerpt: 'Oval, round, square, heart — the 2026 guidelines for choosing a cut that fits the face you have, not the one in the magazine.',
-    image: 'https://images.unsplash.com/photo-1622285845703-89336bd3ba2a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80',
     author: 'Elias Voss',
     authorRole: 'Senior Stylist',
     date: 'May 5, 2026',
@@ -114,36 +114,11 @@ window.BWBPOSTS = [
   },
 
   {
-    id: 'pre-appointment-checklist',
-    title: 'What to Do Before Your Appointment: A 5-Minute Checklist',
-    category: 'Tips',
-    excerpt: 'Wash, photo, plan, arrive. Four steps that guarantee you leave happier than you arrived.',
-    image: 'https://images.unsplash.com/photo-1593702295286-2bb99c4f4d2a?auto=format&fit=crop&w=1200&q=80',
-    author: 'Elias Voss',
-    authorRole: 'Senior Stylist',
-    date: 'April 16, 2026',
-    readTime: '3 min read',
-    tags: ['tips', 'booking', 'checklist'],
-    content: [
-      { type: 'p', text: 'The best appointments are 20% skill and 80% preparation. Five minutes before you leave the house sets up the whole session.' },
-      { type: 'h2', text: 'The checklist' },
-      { type: 'list', items: [
-        'Wash your hair and beard so it is clean and dry — fresh hair lies differently than product-loaded hair.',
-        'Save two photos: one of a style you like, one of a style you definitely do not.',
-        'Know your last cut date — it tells us exactly how far into the grow-out we are.',
-        'Tell us about allergies or skin conditions at booking, not mid-shave.',
-        'Arrive five minutes early so we start on time and you get every minute you paid for.'
-      ]},
-      { type: 'p', text: 'That is it. The consultation gets dramatically faster, the cut gets dramatically better, and you stop having the same conversation in every barber chair.' }
-    ]
-  },
-
-  {
     id: 'haircut-between-visits',
     title: 'How to Care for Your Haircut Between Visits',
     category: 'Tips',
     excerpt: 'Your haircut is an investment that pays interest if you care for it. Three products, two habits, one rule.',
-    image: 'https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/grooming-kit.jpg',
     author: 'Jonas Kim',
     authorRole: 'Grooming Specialist',
     date: 'March 28, 2026',
@@ -169,7 +144,7 @@ window.BWBPOSTS = [
     title: 'Scalp Health: The Quiet Foundation of Great Hair',
     category: 'Treatments',
     excerpt: 'You cannot grow good hair on an unhealthy scalp. Why a monthly scalp treatment is the highest-ROI appointment you can book.',
-    image: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/hairwash.jpg',
     author: 'Jonas Kim',
     authorRole: 'Grooming Specialist',
     date: 'March 10, 2026',
@@ -187,34 +162,6 @@ window.BWBPOSTS = [
       { type: 'h2', text: 'The warning signs' },
       { type: 'p', text: 'Persistent itch, visible flaking on shoulders, or hair that feels thinner at the crown are all reasons to get the scalp looked at. Catching these at a treatment appointment is dramatically cheaper than catching them later.' },
       { type: 'quote', text: 'Great hair is grown, not installed.' }
-    ]
-  },
-
-  {
-    id: 'groom-wedding-timeline',
-    title: "The Groom's Timeline: Grooming for Your Wedding Week",
-    category: 'Occasions',
-    excerpt: 'When to do the trial, when to do the final cut, and what to avoid in the 48 hours before you stand at the altar.',
-    image: 'https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?auto=format&fit=crop&w=1200&q=80',
-    author: 'Marcus Reed',
-    authorRole: 'Master Barber · Founder',
-    date: 'February 20, 2026',
-    readTime: '5 min read',
-    tags: ['wedding', 'groom', 'timeline'],
-    content: [
-      { type: 'p', text: 'The photos last a lifetime; the grooming mistakes last about twelve seconds in the reception line. Here is the timeline that keeps you looking sharp in all three hundred pictures.' },
-      { type: 'h2', text: '3–4 weeks out: the trial' },
-      { type: 'p', text: 'Book a Signature or Classic so you and your barber agree on the final look. This is your rehearsal — never make the real cut a first attempt.' },
-      { type: 'h2', text: '1 week out: the base' },
-      { type: 'p', text: 'A light cleanup keeps you tidy without committing you. No radical changes now — the shape should already be locked.' },
-      { type: 'h2', text: '2 days before: the final' },
-      { type: 'list', items: [
-        'Book Groom\'s Day for the full cut, shave, beard sculpt and detailing.',
-        'Schedule it for two days before, not the morning of — cuts settle into a better shape after a day.',
-        'Skip new skincare products in the final 48 hours. No experiments before the flash photography.',
-        'Save the take-home kit for touch-ups on the day.'
-      ]},
-      { type: 'quote', text: 'The groom is never more himself than two days after the perfect cut.' }
     ]
   }
 ];

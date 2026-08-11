@@ -13,11 +13,11 @@
   var year = new Date().getFullYear();
 
   var explore = [
+    { label: 'Home',        href: base + 'index.html' },
+    { label: 'Home 2',         href: base + 'pages/home-2.html' },
     { label: 'About',       href: base + 'pages/about.html' },
     { label: 'Services',    href: base + 'pages/services.html' },
-    { label: 'Pricing',     href: base + 'pages/pricing.html' },
-    { label: 'Journal',     href: base + 'pages/blog.html' },
-    { label: 'FAQ',         href: base + 'pages/FAQ.html' },
+    { label: 'Blog',     href: base + 'pages/blog.html' },
     { label: 'Contact',     href: base + 'pages/contact.html' }
   ];
 
@@ -28,7 +28,6 @@
     { label: 'Beard Trim & Line-Up', href: base + 'pages/service-details.html?id=beard-sculpt' },
     { label: 'The Full Service',    href: base + 'pages/service-details.html?id=full-service' }
   ];
-
   var html =
     '<footer class="py-16 bg-ink border-t border-smoke">' +
       '<div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-4 gap-10">' +
@@ -86,6 +85,7 @@
           '<a href="' + base + 'pages/Privacy-policy.html" class="hover:text-gold transition">Privacy</a>' +
           '<a href="' + base + 'pages/Terms-of-service.html" class="hover:text-gold transition">Terms</a>' +
           '<a href="' + base + 'pages/FAQ.html" class="hover:text-gold transition">FAQs</a>' +
+          '<a href="' + base + 'pages/pricing.html" class="hover:text-gold transition">Pricing</a>' +
         '</div>' +
       '</div>' +
     '</footer>';

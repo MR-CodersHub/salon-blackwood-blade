@@ -13,10 +13,14 @@
   var countEl = document.getElementById('servicesCount');
 
   function card(s) {
+    var imgUrl = (s.image && s.image.indexOf('http') === 0 && s.image.indexOf('w=') === -1)
+      ? (s.image.indexOf('?') !== -1 ? s.image + '&w=800' : s.image + '?w=800')
+      : s.image;
+
     return (
       '<article class="card group flex flex-col reveal">' +
         '<a href="service-details.html?id=' + s.id + '" class="block overflow-hidden aspect-[16/10]">' +
-          '<img src="' + s.image + '&w=800" alt="' + s.name + '" class="w-full h-full object-cover grayscale-[35%] brightness-[0.85] group-hover:grayscale-0 group-hover:brightness-100 transition duration-500 group-hover:scale-[1.05]" loading="lazy" />' +
+          '<img src="' + imgUrl + '" alt="' + s.name + '" class="w-full h-full object-cover grayscale-[35%] brightness-[0.85] group-hover:grayscale-0 group-hover:brightness-100 transition duration-500 group-hover:scale-[1.05]" loading="lazy" />' +
         '</a>' +
         '<div class="p-7 flex flex-col grow">' +
           '<div class="flex items-center justify-between gap-3 mb-4">' +

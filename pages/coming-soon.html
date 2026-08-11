@@ -38,13 +38,11 @@
 </head>
 <body class="bg-ink text-bone font-body antialiased">
 
-  <div id="navbar-root"></div>
-
   <main>
 
     <!-- ============ COUNTDOWN HERO ============ -->
     <section class="relative min-h-screen flex items-center overflow-hidden">
-      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=80')"></div>
       <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink"></div>
 
       <div class="relative max-w-4xl mx-auto px-6 lg:px-10 py-32 text-center w-full">
@@ -77,81 +75,8 @@
         </div>
       </div>
     </section>
-
-    <!-- ============ NOTIFY FORM ============ -->
-    <section class="py-24">
-      <div class="max-w-2xl mx-auto px-6 lg:px-10 text-center">
-        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4 reveal">Get Notified</p>
-        <h2 class="font-display text-4xl md:text-5xl mb-4 reveal">First 100 members get a free Royal Shave.</h2>
-        <p class="text-bone/60 mb-8 reveal">
-          Drop your email and we will send the opening date, plus a founding-member
-          offer the moment doors open.
-        </p>
-        <form class="notify-form reveal" data-success="notifySuccess" novalidate>
-          <div class="flex flex-col sm:flex-row gap-4">
-            <label class="field grow">
-              <span class="sr-only">Email address</span>
-              <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
-              <span class="form-error"></span>
-            </label>
-            <button type="submit" class="btn btn-gold shrink-0">Notify Me</button>
-          </div>
-        </form>
-        <p id="notifySuccess" class="hidden success-banner mt-6">You are on the founding list. Watch your inbox — we will be in touch soon.</p>
-      </div>
-    </section>
-
-    <!-- ============ WHAT'S COMING ============ -->
-    <section class="py-24 bg-coal">
-      <div class="max-w-6xl mx-auto px-6 lg:px-10">
-        <div class="text-center mb-14 reveal">
-          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Inside the New Shop</p>
-          <h2 class="font-display text-4xl md:text-5xl">What is arriving with it</h2>
-        </div>
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="card p-8 reveal">
-            <div class="text-gold mb-5">
-              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16l8-8 8 8"/></svg>
-            </div>
-            <h3 class="font-display text-xl mb-2">A private shave room</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">The Royal Shave, upgraded — its own quiet room, no queue in sight.</p>
-          </div>
-          <div class="card p-8 reveal">
-            <div class="text-gold mb-5">
-              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h18M5 8h14M5 16h14"/></svg>
-            </div>
-            <h3 class="font-display text-xl mb-2">Four more chairs</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">More barbers, more slots, same standard — plus evening hours.</p>
-          </div>
-          <div class="card p-8 reveal">
-            <div class="text-gold mb-5">
-              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z"/></svg>
-            </div>
-            <h3 class="font-display text-xl mb-2">The house product bar</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">Our oils, balms and brushes get a permanent home — built for sampling.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ BACK HOME ============ -->
-    <section class="py-24 text-center">
-      <div class="max-w-2xl mx-auto px-6 reveal">
-        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Meanwhile, Downtown</p>
-        <h2 class="font-display text-4xl md:text-5xl mb-6">The original is still open, as always.</h2>
-        <div class="flex flex-col sm:flex-row justify-center gap-4">
-          <a href="../index.html" class="btn btn-gold">Back to Home</a>
-          <a href="contact.html" class="btn btn-outline">Book at the Current Shop</a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <div id="footer-root"></div>
-
-  <script src="../js/navbar.js"></script>
-  <script src="../js/footer.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/form-validation.js"></script>
   <script src="../js/coming-soon.js"></script>

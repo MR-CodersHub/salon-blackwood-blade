@@ -13,7 +13,7 @@ window.BWBSERVICES = [
     duration: '30 min',
     tagline: 'The barbershop essential, done properly.',
     summary: 'Consultation, scissor & clipper cut, and a clean finish.',
-    image: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80',
     icon: '<path d="M6 4l6 6 6-6M4 14h16M6 20h12" />',
     features: [
       'One-on-one style consultation',
@@ -52,7 +52,7 @@ window.BWBSERVICES = [
     duration: '60 min',
     tagline: 'Our most-requested grooming ritual.',
     summary: 'Precision haircut paired with a hot-towel treatment and beard sculpt.',
-    image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80',
     icon: '<path d="M3 12h18M5 8h14M5 16h14" />',
     features: [
       'Precision haircut of your choice',
@@ -92,7 +92,7 @@ window.BWBSERVICES = [
     duration: '90 min',
     tagline: 'Ninety minutes of head-to-neck care.',
     summary: 'Cut, wash, hot-towel shave, beard sculpt and detailing — the complete groom.',
-    image: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/grooming-kit.jpg',
     icon: '<path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z" />',
     features: [
       'Cut, wash & scalp massage',
@@ -132,7 +132,7 @@ window.BWBSERVICES = [
     duration: '45 min',
     tagline: 'The traditional shave, preserved in full.',
     summary: 'Steam, oil, straight-razor and balm — a shave that becomes the best part of your week.',
-    image: 'https://images.unsplash.com/photo-1587909209111-5097ee578ec3?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/hairwash.jpg',
     icon: '<path d="M3 12h18M5 8h14M5 16h14" />',
     features: [
       'Hot-towel steam prep',
@@ -171,7 +171,7 @@ window.BWBSERVICES = [
     duration: '25 min',
     tagline: 'Structure for the face you actually have.',
     summary: 'Shape, clean edges and condition — your beard, but intentional.',
-    image: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&q=80',
+    image: '../assets/beard-trim.jpg',
     icon: '<path d="M6 4l6 6 6-6M4 14h16M6 20h12" />',
     features: [
       'Beard length & shape consult',
@@ -209,7 +209,7 @@ window.BWBSERVICES = [
     duration: '45 min',
     tagline: 'Change the script. Change the cut.',
     summary: 'A structured restyle session for the client who wants a new direction.',
-    image: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80',
     icon: '<path d="M3 12h18M5 8h14M5 16h14" />',
     features: [
       'Face-shape & hair-type analysis',
@@ -236,84 +236,6 @@ window.BWBSERVICES = [
       { label: 'Restyle session', price: '$65', note: '45 minutes' },
       { label: 'Restyle + colour', price: '$95', note: 'With gray blending' },
       { label: 'First-timer price', price: '$45', note: 'Code FIRSTBLADE' }
-    ]
-  },
-
-  {
-    id: 'scalp-revive',
-    name: 'Scalp Revive & Massage',
-    category: 'Treatments',
-    price: 35,
-    duration: '20 min',
-    tagline: 'The quiet foundation of great hair.',
-    summary: 'A scalp treatment and massage that resets tension and feeds the roots.',
-    image: 'https://images.unsplash.com/photo-1635273051932-7e4b6f6c9b6d?auto=format&fit=crop&w=1200&q=80',
-    icon: '<path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z" />',
-    features: [
-      'Scalp assessment',
-      'Hot-towel relaxation',
-      'Nourishing oil massage',
-      'Clarifying rinse',
-      'Home-care recommendation'
-    ],
-    includes: [
-      'Scalp assessment',
-      'Warm oil massage',
-      'Clarifying wash & finish'
-    ],
-    overview: [
-      'Hair grows from the scalp, yet the scalp is the most neglected part of most grooming routines. The Scalp Revive is twenty minutes of warm oil, deliberate pressure and a clarifying wash that leaves you lighter, calmer and with visibly better-conditioned hair.',
-      'Add it to any cut, or book it on its own before a long week. It is the closest thing a barbershop does to a reset button.'
-    ],
-    faqs: [
-      { q: 'Will it help with a dry, flaky scalp?', a: 'Yes — the treatment hydrates and the clarifying rinse removes buildup. We also recommend a home routine to keep it that way.' },
-      { q: 'Is it good for thinning hair?', a: 'The massage improves scalp circulation and the treatment conditions the hair you have. It is a complement, not a cure.' },
-      { q: 'Can I combine it with a haircut?', a: 'Absolutely — it slots neatly into The Signature or The Full Service.' }
-    ],
-    tiers: [
-      { label: 'Standalone', price: '$35', note: '20 minutes' },
-      { label: 'Add to any cut', price: '$25', note: 'When booking a service' },
-      { label: 'Monthly for members', price: '$0', note: 'Insider & Legacy plans' }
-    ]
-  },
-
-  {
-    id: 'grooms-day',
-    name: "Groom's Day",
-    category: 'Packages',
-    price: 180,
-    duration: '120 min',
-    tagline: 'Two hours before the biggest day.',
-    summary: 'The wedding-ready package — cut, shave, facial and full detail for you and your groomsmen.',
-    image: 'https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?auto=format&fit=crop&w=1200&q=80',
-    icon: '<path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z" />',
-    features: [
-      'Cut, wash & styling',
-      'Royal hot-towel shave',
-      'Beard sculpt & conditioning',
-      'Eyebrow, ear & nose detailing',
-      'Prewedding skin reset'
-    ],
-    includes: [
-      'Precision cut & styling',
-      'Royal hot-towel shave',
-      'Beard sculpt & conditioning',
-      'Detailing & skin reset',
-      'Take-home grooming kit'
-    ],
-    overview: [
-      'Groom\'s Day is our two-hour, everything-at-once package for the man about to be photographed more in one afternoon than in the previous year. Cut, royal shave, beard work, detailing and a calming skin reset — sequenced so the results peak exactly on the day.',
-      'It is booked as a single experience or shared with groomsmen, and it comes with a take-home kit so the look survives from rehearsal to reception.'
-    ],
-    faqs: [
-      { q: 'How far ahead should I book?', a: 'Two to three weeks before the wedding for the groom, one week for groomsmen. Saturdays disappear fast.' },
-      { q: 'Is there a discount for the whole party?', a: 'Groups of four or more get 10% off and a reserved block of chairs. Mention it when booking.' },
-      { q: 'Should I get a trial run?', a: 'Yes — book a Signature or Classic 2–4 weeks out so we both know exactly how the final look will sit.' }
-    ],
-    tiers: [
-      { label: 'The groom', price: '$180', note: '120 minutes' },
-      { label: 'Per groomsman', price: '$95', note: 'Cut + shave + line-up' },
-      { label: 'Full party (4+)', price: '-10%', note: 'Reserved block' }
     ]
   }
 ];

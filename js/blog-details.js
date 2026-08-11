@@ -47,6 +47,10 @@
   }
 
   function headerHtml(p) {
+    var mainImg = (p.image && p.image.indexOf('http') === 0 && p.image.indexOf('w=') === -1)
+      ? (p.image.indexOf('?') !== -1 ? p.image + '&w=1400' : p.image + '?w=1400')
+      : p.image;
+
     return (
       '<div class="max-w-3xl mx-auto">' +
         '<a href="blog.html" class="inline-block text-xs uppercase tracking-[0.25em] text-bone/50 hover:text-gold transition mb-8">&larr; Back to Journal</a>' +
@@ -57,17 +61,21 @@
           '<span>·</span><span>' + p.date + '</span>' +
           '<span>·</span><span>' + p.readTime + '</span>' +
         '</div>' +
-        '<img src="' + p.image + '&w=1400" alt="' + p.title.replace(/"/g, '&quot;') + '" class="w-full object-cover aspect-[21/10] mt-10 border border-smoke" loading="lazy" />' +
+        '<img src="' + mainImg + '" alt="' + p.title.replace(/"/g, '&quot;') + '" class="w-full object-cover aspect-[21/10] mt-10 border border-smoke" loading="lazy" />' +
       '</div>'
     );
   }
 
   function sidebarHtml() {
     var recent = posts.slice(0, 3).map(function (p) {
+      var thumbImg = (p.image && p.image.indexOf('http') === 0 && p.image.indexOf('w=') === -1)
+        ? (p.image.indexOf('?') !== -1 ? p.image + '&w=160' : p.image + '?w=160')
+        : p.image;
+
       return (
         '<li class="group">' +
           '<a href="blog-details.html?id=' + p.id + '" class="flex gap-4 items-start">' +
-            '<img src="' + p.image + '&w=160" alt="" class="w-16 h-16 object-cover grayscale-[35%] group-hover:grayscale-0 transition" loading="lazy" />' +
+            '<img src="' + thumbImg + '" alt="" class="w-16 h-16 object-cover grayscale-[35%] group-hover:grayscale-0 transition" loading="lazy" />' +
             '<span class="text-sm text-bone/70 leading-snug hover:text-gold transition group-hover:text-gold">' + p.title + '</span>' +
           '</a>' +
         '</li>'
