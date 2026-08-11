@@ -14,10 +14,10 @@
 
   var explore = [
     { label: 'Home',        href: base + 'index.html' },
-    { label: 'Home 2',         href: base + 'pages/home-2.html' },
+    { label: 'Home 2',      href: base + 'pages/home-2.html' },
     { label: 'About',       href: base + 'pages/about.html' },
     { label: 'Services',    href: base + 'pages/services.html' },
-    { label: 'Blog',     href: base + 'pages/blog.html' },
+    { label: 'Blog',        href: base + 'pages/blog.html' },
     { label: 'Contact',     href: base + 'pages/contact.html' }
   ];
 

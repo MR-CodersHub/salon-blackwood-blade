@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book an Appointment — Blackwood &amp; Blade</title>
+  <meta name="description" content="Reserve a chair at Blackwood &amp; Blade — precision haircuts, classic hot-towel shaves, and tailored grooming packages in Downtown New York." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="top" class="hero relative min-h-[55vh] flex items-end overflow-hidden">
+      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/50 to-ink"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pb-16 pt-32 w-full">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4 reveal">Reserve A Chair</p>
+        <h1 class="font-display text-4xl md:text-6xl lg:text-7xl leading-[0.98] max-w-3xl reveal">
+          Book your session in <em class="text-gold not-italic">under</em> two minutes.
+        </h1>
+        <p class="mt-5 max-w-xl text-bone/70 text-lg leading-relaxed reveal">
+          Select your service, choose your barber, and lock in your slot. Walk-ins are always welcome, but bookings guarantee your chair.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING WIZARD ============ -->
+    <section id="bookingWizard" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+        <!-- Progress Steps Bar -->
+        <div class="mb-14 max-w-3xl mx-auto">
+          <div class="flex items-center justify-between relative">
+            <div class="absolute top-1/2 left-0 right-0 h-0.5 bg-smoke -translate-y-1/2 -z-10"></div>
+            
+            <div class="flex flex-col items-center gap-2">
+              <div id="stepIndicator1" class="w-10 h-10 rounded-full border-2 border-gold bg-gold text-ink font-semibold flex items-center justify-center text-sm">1</div>
+              <span class="text-xs uppercase tracking-wider text-bone/70">Service</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <div id="stepIndicator2" class="w-10 h-10 rounded-full border-2 border-smoke bg-ink text-bone/40 font-semibold flex items-center justify-center text-sm">2</div>
+              <span class="text-xs uppercase tracking-wider text-bone/70">Barber</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <div id="stepIndicator3" class="w-10 h-10 rounded-full border-2 border-smoke bg-ink text-bone/40 font-semibold flex items-center justify-center text-sm">3</div>
+              <span class="text-xs uppercase tracking-wider text-bone/70">Date &amp; Time</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <div id="stepIndicator4" class="w-10 h-10 rounded-full border-2 border-smoke bg-ink text-bone/40 font-semibold flex items-center justify-center text-sm">4</div>
+              <span class="text-xs uppercase tracking-wider text-bone/70">Details</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="bookingWizardForm" novalidate>
+          <div class="grid lg:grid-cols-3 gap-12 items-start">
+            
+            <!-- Main Step Container (2 cols) -->
+            <div class="lg:col-span-2">
+              
+              <!-- STEP 1: Select Service -->
+              <div id="bookingStep1" class="space-y-8">
+                <div>
+                  <h2 class="font-display text-3xl mb-2">1. Choose Your Service</h2>
+                  <p class="text-bone/60 text-sm">Select the service or package you would like to book.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <!-- Service Card 1 -->
+                  <div data-service-id="classic-cut" data-service-name="Classic Haircut" data-service-price="45" data-service-duration="30 min"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Hair · 30 min</span>
+                        <span class="font-display text-2xl text-gold">$45</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">Classic Haircut</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Scissor &amp; clipper cut, style consultation, shampoo wash, and clean finish.</p>
+                    </div>
+                  </div>
+
+                  <!-- Service Card 2 (Default Active) -->
+                  <div data-service-id="signature-cut" data-service-name="The Signature" data-service-price="85" data-service-duration="60 min"
+                    class="card border border-gold bg-coal active-service p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between relative">
+                    <span class="absolute top-0 right-4 -translate-y-1/2 bg-gold text-ink text-[9px] uppercase tracking-widest px-2.5 py-0.5 font-semibold">Popular</span>
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Package · 60 min</span>
+                        <span class="font-display text-2xl text-gold">$85</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">The Signature</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Precision haircut paired with a hot-towel steam treatment, beard sculpt, and scalp massage.</p>
+                    </div>
+                  </div>
+
+                  <!-- Service Card 3 -->
+                  <div data-service-id="full-service" data-service-name="The Full Service" data-service-price="130" data-service-duration="90 min"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Package · 90 min</span>
+                        <span class="font-display text-2xl text-gold">$130</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">The Full Service</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Complete head-to-neck grooming ritual: cut, wash, straight-razor shave, beard conditioning &amp; detailing.</p>
+                    </div>
+                  </div>
+
+                  <!-- Service Card 4 -->
+                  <div data-service-id="royal-shave" data-service-name="Royal Hot-Towel Shave" data-service-price="55" data-service-duration="45 min"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Beard · 45 min</span>
+                        <span class="font-display text-2xl text-gold">$55</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">Royal Hot-Towel Shave</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Steamed towel prep, pre-shave oil, straight-razor pass, cool towel finish &amp; aftershave balm.</p>
+                    </div>
+                  </div>
+
+                  <!-- Service Card 5 -->
+                  <div data-service-id="beard-sculpt" data-service-name="Beard Trim &amp; Line-Up" data-service-price="30" data-service-duration="25 min"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Beard · 25 min</span>
+                        <span class="font-display text-2xl text-gold">$30</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">Beard Trim &amp; Line-Up</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Precision trim, beard line-up on cheeks &amp; neck, and house conditioning oil finish.</p>
+                    </div>
+                  </div>
+
+                  <!-- Service Card 6 -->
+                  <div data-service-id="style-consult" data-service-name="Style Consultation &amp; Restyle" data-service-price="65" data-service-duration="45 min"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-gold text-xs uppercase tracking-widest">Hair · 45 min</span>
+                        <span class="font-display text-2xl text-gold">$65</span>
+                      </div>
+                      <h3 class="font-display text-xl mb-2">Style Consult &amp; Restyle</h3>
+                      <p class="text-bone/60 text-xs leading-relaxed">Face-shape analysis, lifestyle fitting, restyle cut, and home product guidance plan.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex justify-end pt-6">
+                  <button type="button" data-next-step="2" class="btn btn-gold">Continue to Barber &rarr;</button>
+                </div>
+              </div>
+
+              <!-- STEP 2: Select Barber -->
+              <div id="bookingStep2" class="hidden space-y-8">
+                <div>
+                  <h2 class="font-display text-3xl mb-2">2. Select Your Barber</h2>
+                  <p class="text-bone/60 text-sm">Choose a preferred barber or select 'Any Available' for the earliest opening.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <!-- Barber Option 1 -->
+                  <div data-barber-id="any" data-barber-name="Any Available Barber"
+                    class="card border border-gold bg-coal active-barber p-6 cursor-pointer hover:border-gold transition flex items-center gap-5">
+                    <div class="w-16 h-16 rounded-full bg-smoke flex items-center justify-center shrink-0 border border-gold/40 text-gold">
+                      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a8.5 8.5 0 0 1 13 0"/></svg>
+                    </div>
+                    <div>
+                      <h3 class="font-display text-xl">Any Available Barber</h3>
+                      <p class="text-gold text-xs uppercase tracking-wider mt-1">First Available Slot</p>
+                      <p class="text-bone/50 text-xs mt-1">Great for maximum flexibility.</p>
+                    </div>
+                  </div>
+
+                  <!-- Barber Option 2 -->
+                  <div data-barber-id="marcus" data-barber-name="Marcus Reed (Master Barber)"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex items-center gap-5">
+                    <img src="../assets/barber1.jpg" alt="Marcus Reed" class="w-16 h-16 rounded-full object-cover shrink-0 border border-gold/40" />
+                    <div>
+                      <h3 class="font-display text-xl">Marcus Reed</h3>
+                      <p class="text-gold text-xs uppercase tracking-wider mt-1">Master Barber · Founder</p>
+                      <p class="text-bone/50 text-xs mt-1">12 yrs behind the chair. Classic specialist.</p>
+                    </div>
+                  </div>
+
+                  <!-- Barber Option 3 -->
+                  <div data-barber-id="elias" data-barber-name="Elias Voss (Senior Stylist)"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex items-center gap-5">
+                    <img src="../assets/barber2.jpg" alt="Elias Voss" class="w-16 h-16 rounded-full object-cover shrink-0 border border-gold/40" />
+                    <div>
+                      <h3 class="font-display text-xl">Elias Voss</h3>
+                      <p class="text-gold text-xs uppercase tracking-wider mt-1">Senior Stylist</p>
+                      <p class="text-bone/50 text-xs mt-1">London trained. Fades &amp; modern crops.</p>
+                    </div>
+                  </div>
+
+                  <!-- Barber Option 4 -->
+                  <div data-barber-id="jonas" data-barber-name="Jonas Kim (Grooming Specialist)"
+                    class="card border border-smoke p-6 cursor-pointer hover:border-gold transition flex items-center gap-5">
+                    <img src="../assets/barber3.jpg" alt="Jonas Kim" class="w-16 h-16 rounded-full object-cover shrink-0 border border-gold/40" />
+                    <div>
+                      <h3 class="font-display text-xl">Jonas Kim</h3>
+                      <p class="text-gold text-xs uppercase tracking-wider mt-1">Grooming Specialist</p>
+                      <p class="text-bone/50 text-xs mt-1">Beard sculptor &amp; scalp care devotee.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex justify-between pt-6">
+                  <button type="button" data-prev-step="1" class="btn btn-outline">&larr; Back</button>
+                  <button type="button" data-next-step="3" class="btn btn-gold">Select Date &amp; Time &rarr;</button>
+                </div>
+              </div>
+
+              <!-- STEP 3: Select Date & Time Slot -->
+              <div id="bookingStep3" class="hidden space-y-8">
+                <div>
+                  <h2 class="font-display text-3xl mb-2">3. Date &amp; Time Slot</h2>
+                  <p class="text-bone/60 text-sm">Pick your appointment date and preferred time slot.</p>
+                </div>
+
+                <div class="card p-8 border border-smoke space-y-8">
+                  <label class="field max-w-sm">
+                    <span class="text-sm font-medium uppercase tracking-wider text-bone/80">Appointment Date</span>
+                    <input id="bookingDate" type="date" required class="w-full bg-ink border border-smoke px-4 py-3 text-bone focus:border-gold outline-none mt-2" />
+                  </label>
+
+                  <div>
+                    <p class="text-xs uppercase tracking-[0.25em] text-gold mb-4">Morning Slots</p>
+                    <div class="flex flex-wrap gap-3">
+                      <button type="button" data-time-slot="10:00 AM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">10:00 AM</button>
+                      <button type="button" data-time-slot="11:15 AM" class="px-5 py-2.5 border bg-gold text-ink font-semibold text-xs uppercase tracking-wider">11:15 AM</button>
+                      <button type="button" data-time-slot="11:45 AM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">11:45 AM</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <p class="text-xs uppercase tracking-[0.25em] text-gold mb-4">Afternoon &amp; Evening Slots</p>
+                    <div class="flex flex-wrap gap-3">
+                      <button type="button" data-time-slot="1:30 PM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">1:30 PM</button>
+                      <button type="button" data-time-slot="3:00 PM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">3:00 PM</button>
+                      <button type="button" data-time-slot="4:30 PM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">4:30 PM</button>
+                      <button type="button" data-time-slot="6:00 PM" class="px-5 py-2.5 border border-smoke text-bone/80 text-xs uppercase tracking-wider hover:border-gold transition">6:00 PM</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex justify-between pt-6">
+                  <button type="button" data-prev-step="2" class="btn btn-outline">&larr; Back</button>
+                  <button type="button" data-next-step="4" class="btn btn-gold">Enter Details &rarr;</button>
+                </div>
+              </div>
+
+              <!-- STEP 4: Personal Details -->
+              <div id="bookingStep4" class="hidden space-y-8">
+                <div>
+                  <h2 class="font-display text-3xl mb-2">4. Your Details</h2>
+                  <p class="text-bone/60 text-sm">Provide your contact info to confirm the booking.</p>
+                </div>
+
+                <div class="card p-8 border border-smoke space-y-6">
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <label class="field">
+                      <span>Full Name</span>
+                      <input id="clientName" required type="text" placeholder="John Doe" autocomplete="name" />
+                      <span class="form-error"></span>
+                    </label>
+                    <label class="field">
+                      <span>Email Address</span>
+                      <input id="clientEmail" required type="email" placeholder="john@example.com" autocomplete="email" />
+                      <span class="form-error"></span>
+                    </label>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <label class="field">
+                      <span>Phone Number <span class="text-bone/40">(SMS confirmation)</span></span>
+                      <input id="clientPhone" type="tel" placeholder="(212) 555-0199" autocomplete="tel" />
+                      <span class="form-error"></span>
+                    </label>
+                    <label class="field">
+                      <span>Special Requests <span class="text-bone/40">(optional)</span></span>
+                      <input id="clientNotes" type="text" placeholder="e.g. skin allergy, wedding prep, quiet appointment" />
+                      <span class="form-error"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="flex justify-between pt-6">
+                  <button type="button" data-prev-step="3" class="btn btn-outline">&larr; Back</button>
+                  <button type="submit" class="btn btn-gold">Confirm Appointment &rarr;</button>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Booking Summary Sidebar -->
+            <div class="lg:col-span-1 sticky top-28">
+              <div class="card p-8 border border-gold bg-coal">
+                <h3 class="font-display text-2xl mb-6 pb-4 border-b border-smoke">Booking Summary</h3>
+
+                <div class="space-y-4 text-sm">
+                  <div>
+                    <span class="text-bone/50 text-xs uppercase tracking-wider block">Service</span>
+                    <span class="summary-service-name font-medium text-bone text-base">The Signature</span>
+                    <span class="summary-service-duration text-xs text-gold ml-2">(60 min)</span>
+                  </div>
+
+                  <div>
+                    <span class="text-bone/50 text-xs uppercase tracking-wider block">Barber</span>
+                    <span class="summary-barber-name font-medium text-bone">Any Available Barber</span>
+                  </div>
+
+                  <div>
+                    <span class="text-bone/50 text-xs uppercase tracking-wider block">Date &amp; Time</span>
+                    <span class="summary-date-time font-medium text-bone">Tomorrow at 11:15 AM</span>
+                  </div>
+
+                  <div>
+                    <span class="text-bone/50 text-xs uppercase tracking-wider block">Location</span>
+                    <span class="font-medium text-bone">228 Mercer Street, New York</span>
+                  </div>
+
+                  <div class="pt-6 border-t border-smoke flex items-center justify-between">
+                    <span class="font-display text-lg">Total Due</span>
+                    <span class="summary-service-price font-display text-3xl text-gold">$85</span>
+                  </div>
+                </div>
+
+                <p class="text-bone/40 text-[11px] leading-relaxed mt-6">
+                  No advance payment required. Pay at the shop after your haircut. Free cancellation up to 2 hours before your slot.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </form>
+
+        <!-- SUCCESS CONFIRMATION VIEW -->
+        <div id="bookingSuccess" class="hidden max-w-3xl mx-auto py-16 px-8 card border border-gold text-center space-y-6">
+          <div class="w-16 h-16 rounded-full bg-gold/20 text-gold flex items-center justify-center mx-auto border border-gold">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <p class="text-gold text-xs uppercase tracking-[0.3em]">Appointment Confirmed</p>
+          <h2 class="font-display text-4xl md:text-5xl">See you in the chair, <span id="confirmName">Friend</span>.</h2>
+          <p class="text-bone/70 max-w-lg mx-auto">
+            Your reservation has been locked in. We have dispatched a confirmation email with calendar invites.
+          </p>
+
+          <div class="card p-6 bg-ink border border-smoke max-w-md mx-auto text-left space-y-3 text-sm">
+            <div class="flex justify-between border-b border-smoke/60 pb-2">
+              <span class="text-bone/50">Reference Code:</span>
+              <span id="confirmRefCode" class="font-mono text-gold">BB-849201</span>
+            </div>
+            <div class="flex justify-between border-b border-smoke/60 pb-2">
+              <span class="text-bone/50">Service:</span>
+              <span id="confirmService" class="font-medium">The Signature</span>
+            </div>
+            <div class="flex justify-between border-b border-smoke/60 pb-2">
+              <span class="text-bone/50">Barber:</span>
+              <span id="confirmBarber" class="font-medium">Any Available</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-bone/50">Date &amp; Time:</span>
+              <span id="confirmDate" class="font-medium text-gold">11:15 AM</span>
+            </div>
+          </div>
+
+          <div class="pt-6 flex justify-center gap-4">
+            <a href="../index.html" class="btn btn-gold">Back to Home</a>
+            <a href="services.html" class="btn btn-outline">Explore All Services</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ POLICIES & INFO ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Good to Know</p>
+          <h2 class="font-display text-4xl md:text-5xl">Booking Policies</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Walk-ins Welcome</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Have extra time? Stop by 228 Mercer Street. If a chair is open, we will get you seated immediately.
+            </p>
+          </div>
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Free Cancellations</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Plans change. Cancel or reschedule up to 2 hours before your appointment with zero penalty.
+            </p>
+          </div>
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Punctuality Promise</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              We respect your day. If your barber is delayed by more than 10 minutes, your next hot towel treatment is on us.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/booking.js"></script>
+</body>
+</html>

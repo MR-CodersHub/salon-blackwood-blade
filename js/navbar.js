@@ -55,7 +55,7 @@
         '</ul>' +
         '<div class="hidden md:flex items-center gap-5">' +
           toggles +
-          '<a href="' + base + 'pages/contact.html" class="px-5 py-2 border border-gold text-gold text-sm uppercase tracking-[0.18em] hover:bg-gold hover:text-ink transition">Book a Seat</a>' +
+          '<a href="' + base + 'pages/booking.html" class="nav-book-btn">Book a Seat</a>' +
         '</div>' +
         '<button id="menuToggle" class="md:hidden text-bone" aria-label="Open menu">' +
           '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>' +
@@ -68,7 +68,7 @@
           }).join('') +
           '<li class="pt-3 border-t border-smoke">' + toggles + '</li>' +
           '<li class="pt-4 border-t border-smoke">' +
-            '<a href="' + base + 'pages/contact.html" class="inline-block px-5 py-2 border border-gold text-gold uppercase tracking-[0.18em]">Book a Seat</a>' +
+            '<a href="' + base + 'pages/booking.html" class="nav-book-btn w-full">Book a Seat</a>' +
           '</li>' +
         '</ul>' +
       '</div>' +
@@ -77,12 +77,23 @@
   var rootEl = document.getElementById('navbar-root');
   if (rootEl) rootEl.innerHTML = navHtml;
 
-  /* ---------- Nav: blur on scroll ---------- */
+  /* ---------- Nav: blur on scroll & hero contrast detection ---------- */
   var nav = document.getElementById('nav');
+  var hasDarkHero = !!document.querySelector('.hero, .page-hero');
+
   function onScroll() {
     if (!nav) return;
-    if (window.scrollY > 40) nav.classList.add('scrolled');
-    else nav.classList.remove('scrolled');
+    if (window.scrollY > 40) {
+      nav.classList.add('scrolled');
+      nav.classList.remove('on-dark-hero');
+    } else {
+      nav.classList.remove('scrolled');
+      if (hasDarkHero) {
+        nav.classList.add('on-dark-hero');
+      } else {
+        nav.classList.remove('on-dark-hero');
+      }
+    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
