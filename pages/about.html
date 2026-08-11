@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Blackwood &amp; Blade</title>
+  <meta name="description" content="The story, mission and people behind Blackwood &amp; Blade — a modern men's grooming salon in Downtown New York since 2014." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=1600&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5">About Us</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[0.95] max-w-3xl">Built on chairs, razors, and repeat visits.</h1>
+        <p class="mt-6 max-w-xl text-bone/70 text-lg leading-relaxed">
+          A short story about a salon that started with one chair and a conviction:
+          men deserve better grooming, done properly.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ STORY + STATS ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Our Story</p>
+          <h2 class="font-display text-4xl md:text-5xl mb-6">From one chair on Mercer Street</h2>
+          <p class="text-bone/70 leading-relaxed mb-5">
+            In 2014, Marcus Reed was a twelve-year veteran of other people's barbershops,
+            always leaving frustrated by the rush — the twenty-minute haircut, the
+            two-towel shave, the product you never asked for. He opened Blackwood &amp; Blade
+            with a single chair, a straight razor he had been carrying for a decade, and a
+            simple rule: no appointment leaves the chair until it is right.
+          </p>
+          <p class="text-bone/70 leading-relaxed mb-5">
+            That rule built the business. Clients told clients. The second chair arrived
+            a year later, then Elias Voss from London, then Jonas Kim from the beard
+            care world. Today we are three barbers, four chairs, and thousands of
+            returning regulars who book the same appointment with the same barber —
+            the highest compliment a shop can receive.
+          </p>
+          <p class="text-bone/70 leading-relaxed">
+            We still use a straight razor, still steam our own towels, and still believe
+            the consultation matters as much as the cut.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 reveal">
+          <div class="card p-8">
+            <div class="stat">
+              <b>2014</b>
+              <span>Established</span>
+            </div>
+          </div>
+          <div class="card p-8">
+            <div class="stat">
+              <b>12</b>
+              <span>Years behind the chair</span>
+            </div>
+          </div>
+          <div class="card p-8">
+            <div class="stat">
+              <b>4</b>
+              <span>Chairs in the shop</span>
+            </div>
+          </div>
+          <div class="card p-8">
+            <div class="stat">
+              <b>30k+</b>
+              <span>Appointments served</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION & VISION ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">What Drives Us</p>
+          <h2 class="font-display text-4xl md:text-6xl">Mission &amp; Vision</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div class="card p-10 reveal">
+            <div class="text-gold mb-6">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-4">Our Mission</h3>
+            <p class="text-bone/60 leading-relaxed">
+              To make precision grooming a habit, not a chore — by giving every man the
+              consultation, the technique and the fifteen extra minutes that turn a
+              haircut into an appointment worth keeping.
+            </p>
+          </div>
+          <div class="card p-10 reveal">
+            <div class="text-gold mb-6">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-4">Our Vision</h3>
+            <p class="text-bone/60 leading-relaxed">
+              A neighborhood where every man has a barber he trusts with his look —
+              and where the barbershop is once again the room you look forward to
+              entering, not the errand you schedule.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HISTORY TIMELINE ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-5xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Road Here</p>
+          <h2 class="font-display text-4xl md:text-6xl">A decade in the chair</h2>
+        </div>
+        <div class="space-y-10 max-w-2xl mx-auto">
+          <div class="timeline-item reveal">
+            <p class="text-gold text-xs uppercase tracking-[0.3em]">2014</p>
+            <h3 class="font-display text-xl mt-1">The first chair</h3>
+            <p class="text-bone/60 text-sm leading-relaxed mt-2">
+              Marcus opens Blackwood &amp; Blade on Mercer Street. One chair, one razor,
+              a twelve-year reputation riding on it.
+            </p>
+          </div>
+          <div class="timeline-item reveal">
+            <p class="text-gold text-xs uppercase tracking-[0.3em]">2016</p>
+            <h3 class="font-display text-xl mt-1">Two chairs, one ritual</h3>
+            <p class="text-bone/60 text-sm leading-relaxed mt-2">
+              The Royal Hot-Towel Shave joins the menu and becomes the service that
+              turns first-timers into regulars.
+            </p>
+          </div>
+          <div class="timeline-item reveal">
+            <p class="text-gold text-xs uppercase tracking-[0.3em]">2019</p>
+            <h3 class="font-display text-xl mt-1">The team grows</h3>
+            <p class="text-bone/60 text-sm leading-relaxed mt-2">
+              Elias Voss arrives from London, then Jonas Kim. Four chairs, three
+              specialists, zero compromise.
+            </p>
+          </div>
+          <div class="timeline-item reveal">
+            <p class="text-gold text-xs uppercase tracking-[0.3em]">2022</p>
+            <h3 class="font-display text-xl mt-1">Membership era</h3>
+            <p class="text-bone/60 text-sm leading-relaxed mt-2">
+              The Regular, Insider and Legacy plans launch so regulars can stop
+              counting visits and start keeping them.
+            </p>
+          </div>
+          <div class="timeline-item reveal">
+            <p class="text-gold text-xs uppercase tracking-[0.3em]">2026</p>
+            <h3 class="font-display text-xl mt-1">Still sharp</h3>
+            <p class="text-bone/60 text-sm leading-relaxed mt-2">
+              Thirty thousand appointments later, the rule has not changed:
+              nothing leaves the chair until it is right.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VALUES ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">How We Work</p>
+          <h2 class="font-display text-4xl md:text-6xl">Four values, every appointment</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Precision</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Scissor over comb, straight edge, clean line. We measure twice and cut once.
+            </p>
+          </div>
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Honesty</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              If a style will not suit you, we say so — and we offer the one that will.
+            </p>
+          </div>
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Patience</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Appointments are booked at their real length. Fifteen extra minutes are
+              the whole difference.
+            </p>
+          </div>
+          <div class="card p-8 reveal">
+            <h3 class="font-display text-xl mb-3 text-gold">Craft</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Straight razors, steamed towels, and product we would actually recommend.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-20 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Chair</p>
+          <h2 class="font-display text-4xl md:text-6xl">The people behind the scissors</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10">
+          <article class="barber-card text-center reveal">
+            <div class="barber-photo mb-6">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Marcus Reed, Master Barber" loading="lazy" />
+            </div>
+            <h3 class="font-display text-2xl">Marcus Reed</h3>
+            <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Master Barber · Founder</p>
+            <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+              Twelve years behind the chair. Classic cuts and traditional straight-razor
+              shaves are his home turf.
+            </p>
+          </article>
+          <article class="barber-card text-center reveal">
+            <div class="barber-photo mb-6">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Elias Voss, Senior Stylist" loading="lazy" />
+            </div>
+            <h3 class="font-display text-2xl">Elias Voss</h3>
+            <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Senior Stylist</p>
+            <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+              Trained in London. Sharp fades, modern crops, and a calm hand with
+              first-timers.
+            </p>
+          </article>
+          <article class="barber-card text-center reveal">
+            <div class="barber-photo mb-6">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80" alt="Jonas Kim, Grooming Specialist" loading="lazy" />
+            </div>
+            <h3 class="font-display text-2xl">Jonas Kim</h3>
+            <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Grooming Specialist</p>
+            <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+              Beard sculptor and scalp-care devotee. If it grows on your face, he
+              knows what to do with it.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Word of Mouth</p>
+          <h2 class="font-display text-4xl md:text-6xl">What regulars say</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "I booked The Signature before my wedding and never went anywhere else
+              again. The chair is worth the walk downtown."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Daniel Osei</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">Insider member · 2 yrs</p>
+            </figcaption>
+          </figure>
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "Marcus is the first barber who told me what not to do. That honesty
+              costs nothing and saves everything."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Tomás Rivera</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">Regular member · 3 yrs</p>
+            </figcaption>
+          </figure>
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "The hot-towel shave should be classified as therapy. I come for the
+              shave, stay for the forty minutes off my phone."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Arjun Mehta</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">Legacy member · 4 yrs</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Your Turn</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">Come sit in the good chair.</h2>
+        <p class="text-bone/60 mb-8 max-w-md mx-auto">
+          First visit? New clients get $20 off with code FIRSTBLADE — no membership
+          required.
+        </p>
+        <a href="contact.html" class="btn btn-gold">Book an Appointment</a>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+</body>
+</html>

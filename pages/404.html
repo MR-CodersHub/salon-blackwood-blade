@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page Not Found — Blackwood &amp; Blade</title>
+  <meta name="description" content="That page has left the chair. Head back to Blackwood &amp; Blade and find what you were looking for." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ BIG 404 ============ -->
+    <section class="relative min-h-[70vh] flex items-center overflow-hidden">
+      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80')"></div>
+      <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink"></div>
+
+      <div class="relative max-w-4xl mx-auto px-6 lg:px-10 py-24 text-center">
+        <p class="font-display text-[9rem] md:text-[16rem] leading-none text-gold/20 select-none">404</p>
+        <h1 class="font-display text-4xl md:text-6xl -mt-10 md:-mt-16">This page is still in the waiting room.</h1>
+        <p class="mt-6 max-w-md mx-auto text-bone/70 leading-relaxed">
+          The page you are after has been moved, retired, or never made it to the
+          chair. Let us point you somewhere sharp instead.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+          <a href="../index.html" class="btn btn-gold">Back to Home</a>
+          <a href="contact.html" class="btn btn-outline">Contact the Shop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK LINKS ============ -->
+    <section class="py-24">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Find Your Way</p>
+          <h2 class="font-display text-4xl md:text-5xl">Most people land here looking for&hellip;</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+          <a href="services.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">Services</h3>
+            <p class="text-bone/50 text-sm">Every cut, shave and package.</p>
+          </a>
+          <a href="pricing.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">Pricing</h3>
+            <p class="text-bone/50 text-sm">Menu prices &amp; memberships.</p>
+          </a>
+          <a href="blog.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">The Journal</h3>
+            <p class="text-bone/50 text-sm">Grooming guides &amp; advice.</p>
+          </a>
+          <a href="about.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">About</h3>
+            <p class="text-bone/50 text-sm">The story behind the shop.</p>
+          </a>
+          <a href="FAQ.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">FAQ</h3>
+            <p class="text-bone/50 text-sm">Quick answers to common questions.</p>
+          </a>
+          <a href="contact.html" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">Contact</h3>
+            <p class="text-bone/50 text-sm">Book, call or message the shop.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POPULAR SERVICES ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+          <div>
+            <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Popular Right Now</p>
+            <h2 class="font-display text-4xl md:text-5xl">The services everyone books</h2>
+          </div>
+          <a href="services.html" class="btn btn-outline">All Services</a>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <a href="service-details.html?id=signature-cut" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">The Signature</h3>
+            <p class="text-bone/50 text-sm mb-5">Cut, hot towel &amp; beard sculpt.</p>
+            <p class="font-display text-2xl text-gold">$85</p>
+          </a>
+          <a href="service-details.html?id=royal-shave" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">Royal Hot-Towel Shave</h3>
+            <p class="text-bone/50 text-sm mb-5">The traditional shave, in full.</p>
+            <p class="font-display text-2xl text-gold">$55</p>
+          </a>
+          <a href="service-details.html?id=beard-sculpt" class="card p-8 group reveal">
+            <h3 class="font-display text-xl mb-2 group-hover:text-gold transition">Beard Trim &amp; Line-Up</h3>
+            <p class="text-bone/50 text-sm mb-5">Shape, edges &amp; condition.</p>
+            <p class="font-display text-2xl text-gold">$30</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Still Lost?</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">Or just skip the browsing.</h2>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="contact.html" class="btn btn-gold">Book a Seat</a>
+          <a href="../index.html" class="btn btn-outline">Home</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+</body>
+</html>

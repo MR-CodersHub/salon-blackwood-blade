@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coming Soon — Blackwood &amp; Blade</title>
+  <meta name="description" content="Something new is being sharpened at Blackwood &amp; Blade. Get notified when the doors open." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ COUNTDOWN HERO ============ -->
+    <section class="relative min-h-screen flex items-center overflow-hidden">
+      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/60 to-ink"></div>
+
+      <div class="relative max-w-4xl mx-auto px-6 lg:px-10 py-32 text-center w-full">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5 reveal">Something Is Being Sharpened</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[0.95] reveal">
+          The second Blackwood &amp; Blade is <em class="text-gold not-italic">coming soon</em>.
+        </h1>
+        <p class="mt-6 max-w-xl mx-auto text-bone/70 text-lg leading-relaxed reveal">
+          Four new chairs, a private shave room, and the same rule we opened with in
+          2014: nothing leaves the chair until it is right.
+        </p>
+
+        <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto reveal">
+          <div class="border border-smoke bg-coal/60 backdrop-blur px-4 py-6">
+            <p id="cdDays" class="font-display text-4xl md:text-5xl text-gold">00</p>
+            <p class="text-bone/50 text-[10px] uppercase tracking-[0.3em] mt-2">Days</p>
+          </div>
+          <div class="border border-smoke bg-coal/60 backdrop-blur px-4 py-6">
+            <p id="cdHours" class="font-display text-4xl md:text-5xl text-gold">00</p>
+            <p class="text-bone/50 text-[10px] uppercase tracking-[0.3em] mt-2">Hours</p>
+          </div>
+          <div class="border border-smoke bg-coal/60 backdrop-blur px-4 py-6">
+            <p id="cdMins" class="font-display text-4xl md:text-5xl text-gold">00</p>
+            <p class="text-bone/50 text-[10px] uppercase tracking-[0.3em] mt-2">Minutes</p>
+          </div>
+          <div class="border border-smoke bg-coal/60 backdrop-blur px-4 py-6">
+            <p id="cdSecs" class="font-display text-4xl md:text-5xl text-gold">00</p>
+            <p class="text-bone/50 text-[10px] uppercase tracking-[0.3em] mt-2">Seconds</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOTIFY FORM ============ -->
+    <section class="py-24">
+      <div class="max-w-2xl mx-auto px-6 lg:px-10 text-center">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4 reveal">Get Notified</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-4 reveal">First 100 members get a free Royal Shave.</h2>
+        <p class="text-bone/60 mb-8 reveal">
+          Drop your email and we will send the opening date, plus a founding-member
+          offer the moment doors open.
+        </p>
+        <form class="notify-form reveal" data-success="notifySuccess" novalidate>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <label class="field grow">
+              <span class="sr-only">Email address</span>
+              <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              <span class="form-error"></span>
+            </label>
+            <button type="submit" class="btn btn-gold shrink-0">Notify Me</button>
+          </div>
+        </form>
+        <p id="notifySuccess" class="hidden success-banner mt-6">You are on the founding list. Watch your inbox — we will be in touch soon.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHAT'S COMING ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Inside the New Shop</p>
+          <h2 class="font-display text-4xl md:text-5xl">What is arriving with it</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card p-8 reveal">
+            <div class="text-gold mb-5">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 16l8-8 8 8"/></svg>
+            </div>
+            <h3 class="font-display text-xl mb-2">A private shave room</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">The Royal Shave, upgraded — its own quiet room, no queue in sight.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <div class="text-gold mb-5">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h18M5 8h14M5 16h14"/></svg>
+            </div>
+            <h3 class="font-display text-xl mb-2">Four more chairs</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">More barbers, more slots, same standard — plus evening hours.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <div class="text-gold mb-5">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z"/></svg>
+            </div>
+            <h3 class="font-display text-xl mb-2">The house product bar</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Our oils, balms and brushes get a permanent home — built for sampling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BACK HOME ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Meanwhile, Downtown</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">The original is still open, as always.</h2>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="../index.html" class="btn btn-gold">Back to Home</a>
+          <a href="contact.html" class="btn btn-outline">Book at the Current Shop</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/coming-soon.js"></script>
+</body>
+</html>

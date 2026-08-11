@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Service Details — Blackwood &amp; Blade</title>
+  <meta name="description" content="Full details, pricing tiers and FAQs for every Blackwood &amp; Blade service — haircuts, shaves, beard sculpting and packages." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO (dynamic) ============ -->
+    <section id="serviceHeader" class="pt-36 lg:pt-44 pb-20">
+      <div class="text-center px-6">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Service Details</p>
+        <h1 class="font-display text-4xl md:text-6xl">Loading the service&hellip;</h1>
+        <p class="text-bone/50 mt-4">If nothing appears, open the Services page and choose a service.</p>
+        <a href="services.html" class="btn btn-outline mt-8">Browse All Services</a>
+      </div>
+    </section>
+
+    <!-- ============ BODY (dynamic) ============ -->
+    <div id="serviceBody" class="pb-10"></div>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/data/services-data.js"></script>
+  <script src="../js/service-details.js"></script>
+</body>
+</html>

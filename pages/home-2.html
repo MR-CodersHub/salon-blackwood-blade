@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Shave &amp; Beard Studio — Blackwood &amp; Blade</title>
+  <meta name="description" content="The niche studio inside Blackwood &amp; Blade — straight-razor shaves, beard sculpting and the products that keep it sharp between visits." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="relative min-h-screen flex items-end overflow-hidden">
+      <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=80')"></div>
+      <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/40 to-ink"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pb-24 pt-32 w-full">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5 reveal">The Shave &amp; Beard Studio</p>
+        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl reveal">
+          Where the <em class="text-gold not-italic">razor</em> still does the talking.
+        </h1>
+        <p class="mt-7 max-w-xl text-bone/70 text-lg leading-relaxed reveal">
+          A niche studio inside Blackwood &amp; Blade, dedicated to one thing only:
+          the traditional hot-towel shave and the art of a properly maintained beard.
+        </p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal">
+          <a href="service-details.html?id=royal-shave" class="btn btn-gold">Book the Royal Shave</a>
+          <a href="service-details.html?id=beard-sculpt" class="btn btn-outline">Beard Sculpting</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE DIFFERENCE ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16">
+          <div class="reveal">
+            <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Why It Is Different</p>
+            <h2 class="font-display text-4xl md:text-6xl">Three things no home shave has</h2>
+          </div>
+          <p class="md:max-w-sm text-bone/60 leading-relaxed reveal">
+            Cartridge razors mow hair. This studio is built on the old method — and
+            the difference shows on day two.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
+            <div class="text-gold mb-6">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M4 16l8-8 8 8" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">Steam first</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Every shave begins with a steamed towel that softens the hair and opens
+              the pores. No pulling, no razor burn — just a clean pass.
+            </p>
+          </article>
+
+          <article class="service-card group p-10 border border-gold bg-coal relative reveal">
+            <span class="absolute top-0 right-6 -translate-y-1/2 bg-gold text-ink text-[10px] uppercase tracking-[0.3em] px-3 py-1">The Point</span>
+            <div class="text-gold mb-6">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M6 4l6 6 6-6M4 14h16M6 20h12" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">A real razor</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Single-pass straight-razor work shaves at the true surface of the skin.
+              The close shave lasts days, not hours, and the skin stays calmer.
+            </p>
+          </article>
+
+          <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
+            <div class="text-gold mb-6">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M4 5h16v14H4zM4 9h16" />
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl mb-3">Beard structure</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">
+              Trims are easy to get wrong and hard to undo. We shape to your face,
+              not to a trend — so the beard reads intentional, every single day.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE RITUAL ============ -->
+    <section class="py-24 lg:py-32 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16">
+          <div class="reveal">
+            <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Ritual</p>
+            <h2 class="font-display text-4xl md:text-6xl">One shave, five steps</h2>
+          </div>
+          <p class="md:max-w-sm text-bone/60 leading-relaxed reveal">
+            Nothing about the Royal Shave is rushed. Each step exists for a reason —
+            this is why the result holds.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-4">
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">01</p>
+            <h3 class="font-display text-lg mb-2">Consult</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Skin check, hair direction, and any do-not-touch zones.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">02</p>
+            <h3 class="font-display text-lg mb-2">Steam</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Three warm towels to soften the hair and settle the skin.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">03</p>
+            <h3 class="font-display text-lg mb-2">Oil &amp; lather</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Pre-shave oil, then a brush-built lather that protects.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">04</p>
+            <h3 class="font-display text-lg mb-2">The blade</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Short passes with a straight razor, sharp and single-use.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">05</p>
+            <h3 class="font-display text-lg mb-2">Finish</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Cool towel, balm, and a mirror check you will actually enjoy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The House Line</p>
+          <h2 class="font-display text-4xl md:text-6xl">Take the chair home</h2>
+          <p class="text-bone/60 mt-6 max-w-md mx-auto">
+            The same oils, balms and brushes we use in the studio — no shelf of
+            mystery bottles.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="card group overflow-hidden reveal">
+            <div class="aspect-square overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1593702295286-2bb99c4f4d2a?auto=format&fit=crop&w=700&q=80" alt="House beard oil" class="w-full h-full object-cover grayscale-[35%] group-hover:grayscale-0 transition duration-500 group-hover:scale-105" loading="lazy" />
+            </div>
+            <div class="p-7">
+              <h3 class="font-display text-xl mb-1">Beard Oil · Cedar &amp; Amber</h3>
+              <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mb-4">60ml · Softens + tames</p>
+              <div class="flex items-center justify-between pt-4 border-t border-smoke">
+                <span class="font-display text-xl text-gold">$24</span>
+                <a href="contact.html" class="text-xs uppercase tracking-[0.2em] text-bone/70 hover:text-gold transition">Order →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card group overflow-hidden reveal">
+            <div class="aspect-square overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=700&q=80" alt="House shave balm" class="w-full h-full object-cover grayscale-[35%] group-hover:grayscale-0 transition duration-500 group-hover:scale-105" loading="lazy" />
+            </div>
+            <div class="p-7">
+              <h3 class="font-display text-xl mb-1">Post-Shave Balm</h3>
+              <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mb-4">90ml · Calms + hydrates</p>
+              <div class="flex items-center justify-between pt-4 border-t border-smoke">
+                <span class="font-display text-xl text-gold">$28</span>
+                <a href="contact.html" class="text-xs uppercase tracking-[0.2em] text-bone/70 hover:text-gold transition">Order →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card group overflow-hidden reveal">
+            <div class="aspect-square overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80" alt="House grooming kit" class="w-full h-full object-cover grayscale-[35%] group-hover:grayscale-0 transition duration-500 group-hover:scale-105" loading="lazy" />
+            </div>
+            <div class="p-7">
+              <h3 class="font-display text-xl mb-1">The Grooming Kit</h3>
+              <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mb-4">Oil + balm + brush</p>
+              <div class="flex items-center justify-between pt-4 border-t border-smoke">
+                <span class="font-display text-xl text-gold">$65</span>
+                <a href="contact.html" class="text-xs uppercase tracking-[0.2em] text-bone/70 hover:text-gold transition">Order →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">From the Chair</p>
+          <h2 class="font-display text-4xl md:text-6xl">Beard people, converted</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "I kept a beard for six years before I knew it had a shape. First sculpt
+              session changed everything."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Rafael Cruz</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">Beard sculpt regular</p>
+            </figcaption>
+          </figure>
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "The Royal Shave is the closest I have ever been shaved — and the only
+              shave that never burned my neck."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Owen Callaghan</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">First-time skeptic</p>
+            </figcaption>
+          </figure>
+          <figure class="card p-8 reveal">
+            <blockquote class="font-display text-lg leading-relaxed text-bone/80">
+              "Their beard oil actually smells like the shop. I stock up every month
+              so the smell does not run out."
+            </blockquote>
+            <figcaption class="mt-6 pt-5 border-t border-smoke">
+              <p class="text-sm font-medium">Samir Haddad</p>
+              <p class="text-xs uppercase tracking-[0.2em] text-gold mt-1">House line regular</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEMBERSHIP ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="grid lg:grid-cols-2 gap-0 border border-gold bg-coal">
+          <div class="p-10 lg:p-16 reveal">
+            <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Insider Plan</p>
+            <h2 class="font-display text-4xl md:text-5xl leading-tight mb-6">
+              A shave every quarter.<br />A membership that pays for itself.
+            </h2>
+            <p class="text-bone/60 leading-relaxed mb-8">
+              Two services a month, 15% off add-ons, and a complimentary Royal
+              Hot-Towel Shave every three months — the studio's signature, on the house.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="pricing.html" class="btn btn-gold">See All Plans</a>
+              <a href="service-details.html?id=royal-shave" class="btn btn-outline">Explore the Shave</a>
+            </div>
+          </div>
+          <div class="min-h-[320px] bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1587909209111-5097ee578ec3?auto=format&fit=crop&w=1000&q=80')"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MINI FAQ ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-12 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Quick Answers</p>
+          <h2 class="font-display text-4xl md:text-5xl">Before you ask</h2>
+        </div>
+        <div class="space-y-4">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Will a straight razor make my stubble grow back thicker?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              No — that is a myth. Cutting the hair does not change the follicle. What
+              changes is how it feels: blunt-cut stubble feels sharper than razor-cut,
+              which is why the shave feels softer as it regrows.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>How often should a beard be sculpted?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              Every two to three weeks keeps the lines crisp. Weekly if you are often
+              photographed or like the edge freshly drawn.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Do I need a beard for the Royal Shave?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              No. The shave works on any amount of growth — clean jaw, stubble, or a
+              full beard with the edges shaped and the cheeks cleared.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Chair Awaits</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">Sharp edges. Soft towels. Forty-five minutes off the clock.</h2>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="service-details.html?id=royal-shave" class="btn btn-gold">Book the Royal Shave</a>
+          <a href="contact.html" class="btn btn-outline">Ask a Question</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+</body>
+</html>

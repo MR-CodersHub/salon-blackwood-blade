@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ — Blackwood &amp; Blade</title>
+  <meta name="description" content="Answers to the most asked questions about booking, services, memberships, products and policies at Blackwood &amp; Blade." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5">FAQ</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[0.95] max-w-3xl">Everything you are wondering.</h1>
+        <p class="mt-6 max-w-xl text-bone/70 text-lg leading-relaxed">
+          Booking, services, memberships, products and policies — if it is not here,
+          ask us and we will add it.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ GROUPS ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10 space-y-16">
+
+        <div class="reveal">
+          <h2 class="font-display text-3xl md:text-4xl mb-8 pb-4 border-b border-gold/40">Booking &amp; Arrival</h2>
+          <div class="space-y-4">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Do I need an appointment?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                No — walk-ins are welcome while chairs are open. Booking guarantees your
+                slot and your preferred barber.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How early should I arrive?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Five minutes is plenty. Arriving late simply shortens your own
+                appointment — we cannot push the next client back.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What if I need to cancel?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Free to cancel or reschedule up to 24 hours ahead. Inside 24 hours we
+                ask for 50% of the service to hold the chair.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Do you do group bookings?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — groups of four or more (groomsmen, teams) get 10% off and a
+                reserved block of chairs. Mention the size when you book.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h2 class="font-display text-3xl md:text-4xl mb-8 pb-4 border-b border-gold/40">Services</h2>
+          <div class="space-y-4">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Which service should a first-timer book?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                The Signature is the full experience — cut, hot towel and beard sculpt.
+                For a pure hair fix, start with the Classic Haircut.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Is the straight-razor shave safe for sensitive skin?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — we prep with oil and steam, use a fresh blade each session, and
+                can swap the razor pass for a clipper line-up at the same price.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Do you cut kids' hair?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — kids 12 and under are $28. Book ahead so the calmest chair is
+                waiting.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What if I do not like the result?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Every cut is guaranteed for seven days — come back and we will adjust
+                it free of charge.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h2 class="font-display text-3xl md:text-4xl mb-8 pb-4 border-b border-gold/40">Memberships &amp; Payment</h2>
+          <div class="space-y-4">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How do memberships work?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                A monthly allowance of services that rolls over with your billing cycle.
+                The Regular, Insider and Legacy plans each add discounts and perks.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Can I pause or cancel a membership?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — pause or cancel anytime from your next billing date, no fees.
+                Unused monthly services expire at the end of the cycle.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What payment methods do you accept?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Cards, contactless and cash — in the shop and online. No surcharges,
+                no ATM fees.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Is there a discount for first-timers?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — $20 off any service with code FIRSTBLADE at booking. No
+                membership required.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h2 class="font-display text-3xl md:text-4xl mb-8 pb-4 border-b border-gold/40">Products</h2>
+          <div class="space-y-4">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Can I buy the products you use?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Yes — beard oil, post-shave balm, brushes and the Grooming Kit are at
+                the front desk and available to order via the contact form.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Are the products tested on animals?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Never. The house line is cruelty-free and made in small batches in
+                New York state.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h2 class="font-display text-3xl md:text-4xl mb-8 pb-4 border-b border-gold/40">Policies</h2>
+          <div class="space-y-4">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How is my personal data handled?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                We only keep what we need to run appointments and memberships, and we
+                never sell it. Full details in the Privacy Policy.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Can I read the terms before booking?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Of course — the Terms of Service cover bookings, payments, membership
+                rules and liability. We keep them readable.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What is the refund policy?</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <div class="accordion-panel hidden">
+                Services are non-refundable after delivery but guaranteed for seven
+                days. Unused membership time is refunded pro-rata on cancellation.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT INFO ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-3 gap-6">
+        <div class="card p-8 reveal">
+          <h3 class="font-display text-xl mb-2">Call</h3>
+          <p class="text-bone/60 text-sm">(212) 555-0142<br />Tue–Fri 10am–7pm</p>
+        </div>
+        <div class="card p-8 reveal">
+          <h3 class="font-display text-xl mb-2">Email</h3>
+          <p class="text-bone/60 text-sm">hello@blackwoodandblade.com<br />Replies within one business day</p>
+        </div>
+        <div class="card p-8 reveal">
+          <h3 class="font-display text-xl mb-2">Visit</h3>
+          <p class="text-bone/60 text-sm">228 Mercer Street, NY 10012<br />Walk-ins welcome</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Still Wondering?</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">Ask us directly — a barber, not a script.</h2>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="contact.html" class="btn btn-gold">Send a Message</a>
+          <a href="services.html" class="btn btn-outline">Browse Services</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+</body>
+</html>

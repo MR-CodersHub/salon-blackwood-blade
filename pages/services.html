@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Blackwood &amp; Blade</title>
+  <meta name="description" content="Every service at Blackwood &amp; Blade — precision haircuts, hot-towel shaves, beard sculpting, treatments and full packages." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5">What We Do</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[0.95] max-w-3xl">Every service, done properly.</h1>
+        <p class="mt-6 max-w-xl text-bone/70 text-lg leading-relaxed">
+          Hair, beard, treatments and full packages — each one booked at its real
+          length, each one finished with a mirror check that actually checks.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FILTER + GRID ============ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-10 reveal">
+          <div class="flex flex-wrap gap-3">
+            <button type="button" class="chip active" data-cat="All">All</button>
+            <button type="button" class="chip" data-cat="Hair">Hair</button>
+            <button type="button" class="chip" data-cat="Beard">Beard</button>
+            <button type="button" class="chip" data-cat="Treatments">Treatments</button>
+            <button type="button" class="chip" data-cat="Packages">Packages</button>
+          </div>
+          <p id="servicesCount" class="text-xs uppercase tracking-[0.25em] text-bone/50">0 services</p>
+        </div>
+        <div id="servicesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">How It Works</p>
+          <h2 class="font-display text-4xl md:text-6xl">From walk-in to mirror check</h2>
+        </div>
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">01</p>
+            <h3 class="font-display text-lg mb-2">Book or walk in</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Reserve a slot or grab whatever chair opens. Both are welcome.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">02</p>
+            <h3 class="font-display text-lg mb-2">Consult</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">We talk hair type, routine, and the look you are actually after.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">03</p>
+            <h3 class="font-display text-lg mb-2">The work</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">Cut, shave or treat — at the full length your appointment was booked for.</p>
+          </div>
+          <div class="card p-8 reveal">
+            <p class="font-display text-5xl text-gold/40 mb-4">04</p>
+            <h3 class="font-display text-lg mb-2">The check</h3>
+            <p class="text-bone/60 text-sm leading-relaxed">A mirror, a tilt of the head, and a rework until you nod. Not before.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ADD-ONS ============ -->
+    <section class="py-24">
+      <div class="max-w-5xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Extras</p>
+          <h2 class="font-display text-4xl md:text-5xl">Add-ons for the finish</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-x-16 gap-y-10">
+          <div class="reveal">
+            <dl class="space-y-5">
+              <div class="price-row"><dt>Eyebrow Detailing</dt><dd>$12</dd></div>
+              <div class="price-row"><dt>Ear &amp; Nose Trim</dt><dd>$10</dd></div>
+              <div class="price-row"><dt>Black Mask Treatment</dt><dd>$18</dd></div>
+            </dl>
+          </div>
+          <div class="reveal">
+            <dl class="space-y-5">
+              <div class="price-row"><dt>Premium Product Finish</dt><dd>$8</dd></div>
+              <div class="price-row"><dt>Gray Blending</dt><dd>$40</dd></div>
+              <div class="price-row"><dt>Beard Deep-Condition</dt><dd>$25</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="text-center text-bone/50 text-xs uppercase tracking-[0.25em] mt-12 reveal">
+          Add-ons can be attached to any appointment — mention them at booking
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-12 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Good to Know</p>
+          <h2 class="font-display text-4xl md:text-5xl">Before you book</h2>
+        </div>
+        <div class="space-y-4">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Do I need an appointment?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              No — walk-ins are welcome while chairs are open. Booking simply
+              guarantees your slot and your barber.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Which service should a first-timer book?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              The Signature is the full Blackwood &amp; Blade experience. If you only
+              want a hair fix, the Classic Haircut is the honest starting point.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What is your cancellation policy?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              Life happens. Cancel or reschedule free up to 24 hours before your slot;
+              after that we ask for 50% of the service to hold the chair.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Do you take cards, or cash only?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              Both. Cards, contactless, and cash are all welcome — no ATM fees, no
+              surcharges.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="py-24 text-center">
+      <div class="max-w-2xl mx-auto px-6 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Chair Awaits</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-6">Find the service that fits your week.</h2>
+        <p class="text-bone/60 mb-8 max-w-md mx-auto">
+          First visit? $20 off any service with code FIRSTBLADE.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="contact.html" class="btn btn-gold">Book an Appointment</a>
+          <a href="pricing.html" class="btn btn-outline">View Memberships</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/data/services-data.js"></script>
+  <script src="../js/services.js"></script>
+</body>
+</html>

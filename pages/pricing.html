@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricing &amp; Memberships — Blackwood &amp; Blade</title>
+  <meta name="description" content="Walk-in, Regular, Insider and Legacy plans — plus every service price at Blackwood &amp; Blade. Trial offer for first-timers." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <div id="navbar-root"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1600&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5">Pricing &amp; Memberships</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[0.95] max-w-3xl">Pay per visit, or never pay full price again.</h1>
+        <p class="mt-6 max-w-xl text-bone/70 text-lg leading-relaxed">
+          One honest menu with no mystery charges — plus three memberships that make
+          regular grooming cheaper by design.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ TRIAL BANNER ============ -->
+    <section class="py-16">
+      <div class="max-w-5xl mx-auto px-6 lg:px-10">
+        <div class="border border-gold bg-coal p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6 reveal">
+          <div>
+            <p class="text-gold text-sm uppercase tracking-[0.4em] mb-2">First-Time Trial</p>
+            <h2 class="font-display text-2xl md:text-3xl">$20 off your first service — no membership, no strings.</h2>
+            <p class="text-bone/60 text-sm mt-2">Enter <span class="text-gold font-medium">FIRSTBLADE</span> when you book.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold shrink-0">Claim the Offer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BILLING TOGGLE + PLANS ============ -->
+    <section class="pb-24">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="flex justify-center mb-12 reveal">
+          <div class="inline-flex border border-smoke">
+            <button type="button" class="chip active" data-billing="monthly">Monthly</button>
+            <button type="button" class="chip" data-billing="annual">Annual · 2 months free</button>
+          </div>
+        </div>
+        <p id="billingNote" class="text-center text-xs uppercase tracking-[0.25em] text-bone/50 mb-12 reveal"></p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Walk-in -->
+          <article class="card p-8 flex flex-col reveal">
+            <h3 class="font-display text-xl">Walk-In</h3>
+            <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mt-1">Free forever</p>
+            <p class="font-display text-4xl text-gold mt-6" data-plan="walk-in">$0</p>
+            <p class="text-bone/50 text-xs mt-1" data-plan-note="walk-in">Pay per service</p>
+            <ul class="list-dots space-y-2.5 mt-8 text-sm text-bone/70 grow">
+              <li>Pay standard menu prices</li>
+              <li>Walk-in queue access</li>
+              <li>First-time $20 off code</li>
+              <li>No commitment, no cards on file</li>
+            </ul>
+            <a href="services.html" class="btn btn-outline mt-8">Browse Services</a>
+          </article>
+
+          <!-- The Regular -->
+          <article class="card p-8 flex flex-col reveal">
+            <h3 class="font-display text-xl">The Regular</h3>
+            <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mt-1">For monthly maintenance</p>
+            <p class="font-display text-4xl text-gold mt-6" data-plan="the-regular">$39</p>
+            <p class="text-bone/50 text-xs mt-1" data-plan-note="the-regular">/ month</p>
+            <ul class="list-dots space-y-2.5 mt-8 text-sm text-bone/70 grow">
+              <li>1 service per month</li>
+              <li>10% off additional services</li>
+              <li>Priority booking windows</li>
+              <li>Birthday month treat</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline mt-8">Join the Regulars</a>
+          </article>
+
+          <!-- The Insider -->
+          <article class="card p-8 flex flex-col border-gold relative reveal">
+            <span class="absolute top-0 right-6 -translate-y-1/2 bg-gold text-ink text-[10px] uppercase tracking-[0.3em] px-3 py-1">Most Popular</span>
+            <h3 class="font-display text-xl">The Insider</h3>
+            <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mt-1">The best value</p>
+            <p class="font-display text-4xl text-gold mt-6" data-plan="the-insider">$79</p>
+            <p class="text-bone/50 text-xs mt-1" data-plan-note="the-insider">/ month</p>
+            <ul class="list-dots space-y-2.5 mt-8 text-sm text-bone/70 grow">
+              <li>2 services per month</li>
+              <li>15% off add-ons</li>
+              <li>Quarterly Royal Shave included</li>
+              <li>20% off the house product line</li>
+            </ul>
+            <a href="contact.html" class="btn btn-gold mt-8">Become an Insider</a>
+          </article>
+
+          <!-- The Legacy -->
+          <article class="card p-8 flex flex-col reveal">
+            <h3 class="font-display text-xl">The Legacy</h3>
+            <p class="text-bone/50 text-xs uppercase tracking-[0.2em] mt-1">For the committed</p>
+            <p class="font-display text-4xl text-gold mt-6" data-plan="the-legacy">$149</p>
+            <p class="text-bone/50 text-xs mt-1" data-plan-note="the-legacy">/ month</p>
+            <ul class="list-dots space-y-2.5 mt-8 text-sm text-bone/70 grow">
+              <li>3 services per month</li>
+              <li>20% off add-ons</li>
+              <li>Complimentary Groom's Day yearly</li>
+              <li>Dedicated barber &amp; first access</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline mt-8">Go Legacy</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARISON TABLE ============ -->
+    <section class="pb-24">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-12 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Compare Plans</p>
+          <h2 class="font-display text-4xl md:text-5xl">What you get with each</h2>
+        </div>
+        <div class="overflow-x-auto reveal">
+          <table class="data-table min-w-[720px] bg-coal border border-smoke">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Walk-In</th>
+                <th>The Regular</th>
+                <th>The Insider</th>
+                <th>The Legacy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monthly fee</td>
+                <td>$0</td>
+                <td>$39</td>
+                <td>$79</td>
+                <td>$149</td>
+              </tr>
+              <tr>
+                <td>Services per month</td>
+                <td>—</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Add-on discount</td>
+                <td>—</td>
+                <td>10%</td>
+                <td>15%</td>
+                <td>20%</td>
+              </tr>
+              <tr>
+                <td>Royal Shave included</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="check">Quarterly</td>
+                <td class="check">Quarterly</td>
+              </tr>
+              <tr>
+                <td>Product discount</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="check">20%</td>
+                <td class="check">25%</td>
+              </tr>
+              <tr>
+                <td>Priority booking</td>
+                <td>—</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+                <td class="check">✓</td>
+              </tr>
+              <tr>
+                <td>Groom's Day</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="check">Yearly, free</td>
+              </tr>
+              <tr>
+                <td>Dedicated barber</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="check">✓</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-center text-bone/50 text-xs uppercase tracking-[0.25em] mt-8 reveal">
+          Annual billing saves two months · Pause or cancel anytime
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ MENU ADD-ONS ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-5xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Menu</p>
+          <h2 class="font-display text-4xl md:text-5xl">Popular services &amp; add-ons</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-x-16 gap-y-10">
+          <div class="reveal">
+            <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Hair</h3>
+            <dl class="space-y-5">
+              <div class="price-row"><dt>Classic Haircut</dt><dd>$45</dd></div>
+              <div class="price-row"><dt>Senior Stylist Cut</dt><dd>$65</dd></div>
+              <div class="price-row"><dt>Master Barber Cut</dt><dd>$85</dd></div>
+              <div class="price-row"><dt>Kids Cut <span class="text-bone/40 text-xs ml-2">(12 &amp; under)</span></dt><dd>$28</dd></div>
+              <div class="price-row"><dt>Bang Trim / Neck Cleanup</dt><dd>$15</dd></div>
+            </dl>
+          </div>
+          <div class="reveal">
+            <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Beard &amp; Treatments</h3>
+            <dl class="space-y-5">
+              <div class="price-row"><dt>Beard Trim &amp; Line-Up</dt><dd>$30</dd></div>
+              <div class="price-row"><dt>Royal Hot-Towel Shave</dt><dd>$55</dd></div>
+              <div class="price-row"><dt>Scalp Revive &amp; Massage</dt><dd>$35</dd></div>
+              <div class="price-row"><dt>Gray Blending</dt><dd>$40</dd></div>
+              <div class="price-row"><dt>Groom's Day</dt><dd>$180</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="text-center text-bone/50 text-xs uppercase tracking-[0.25em] mt-14 reveal">
+          Walk-ins welcome · Subject to chair availability
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="py-24">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-12 reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Membership FAQ</p>
+          <h2 class="font-display text-4xl md:text-5xl">Before you commit</h2>
+        </div>
+        <div class="space-y-4">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What happens to unused monthly services?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              They reset at the end of your billing cycle. That is why the Regular plan
+              works best as a true monthly habit.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Can I upgrade or downgrade plans?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              Yes — changes apply from your next billing date with no fees. Upgrades
+              are prorated.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Are memberships worth it for infrequent visits?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              If you visit less than once a month, stay on Walk-In — the menu prices
+              are the same for members and non-members.
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Do memberships auto-renew?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="accordion-panel hidden">
+              Yes, monthly or annually on your chosen billing date. You can cancel or
+              pause at any time before the next renewal.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER + CTA ============ -->
+    <section class="py-24 bg-coal">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10 text-center">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4 reveal">Members-Only First</p>
+        <h2 class="font-display text-4xl md:text-5xl mb-4 reveal">Get launch dates &amp; member offers first.</h2>
+        <p class="text-bone/60 mb-8 reveal">Join the newsletter — members get 48 hours of first access before it hits the public list.</p>
+        <form class="newsletter-form reveal" data-success="priceNewsSuccess" novalidate>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <label class="field grow">
+              <span class="sr-only">Email address</span>
+              <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              <span class="form-error"></span>
+            </label>
+            <button type="submit" class="btn btn-gold shrink-0">Sign Up</button>
+          </div>
+        </form>
+        <p id="priceNewsSuccess" class="hidden success-banner mt-6">You are in — member offers will land in your inbox first.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/pricing.js"></script>
+</body>
+</html>

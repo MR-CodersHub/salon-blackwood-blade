@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blackwood &amp; Blade — Men's Grooming Salon</title>
+  <meta name="description" content="A modern men's grooming salon specializing in precision haircuts, classic shaves, and tailored grooming packages." />
+
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- Tailwind config: bind our brand tokens to CSS variables (enables dark/light) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: 'rgb(var(--c-ink) / <alpha-value>)',
+            coal: 'rgb(var(--c-coal) / <alpha-value>)',
+            smoke: 'rgb(var(--c-smoke) / <alpha-value>)',
+            gold: 'rgb(var(--c-gold) / <alpha-value>)',
+            'gold-soft': 'rgb(var(--c-gold-soft) / <alpha-value>)',
+            bone: 'rgb(var(--c-bone) / <alpha-value>)'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body class="bg-ink text-bone font-body antialiased">
+
+  <!-- ============ SHARED NAV ============ -->
+  <div id="navbar-root"></div>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" class="hero relative min-h-screen flex items-end overflow-hidden">
+    <!-- Background image -->
+    <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80')"></div>
+    <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/40 to-ink"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pb-24 pt-32 w-full">
+      <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5 reveal">Est. 2014 · Downtown</p>
+      <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl reveal">
+        The craft of a <em class="text-gold not-italic">clean</em> cut, refined.
+      </h1>
+      <p class="mt-7 max-w-xl text-bone/70 text-lg leading-relaxed reveal">
+        A modern grooming salon for men who notice the details — precision haircuts,
+        classic hot-towel shaves, and tailored packages from barbers who care.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal">
+        <a href="#booking" class="btn btn-gold">Book an Appointment</a>
+        <a href="#services" class="btn btn-outline">View Services</a>
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="hidden md:flex absolute bottom-10 left-1/2 -translate-x-1/2 items-center gap-3 text-bone/50 text-xs uppercase tracking-[0.3em]">
+        <span>Scroll</span>
+        <span class="block h-px w-12 bg-bone/40"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES / PACKAGES ============ -->
+  <section id="services" class="py-28 lg:py-36">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-20 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">What We Do</p>
+        <h2 class="font-display text-4xl md:text-6xl">Grooming Packages</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card -->
+        <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
+          <div class="text-gold mb-6">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M6 4l6 6 6-6M4 14h16M6 20h12" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl mb-3">The Essentials</h3>
+          <p class="text-bone/60 text-sm leading-relaxed mb-6">A focused 30-minute session — consultation, scissor &amp; clipper cut, and a clean finish.</p>
+          <ul class="text-sm text-bone/70 space-y-2 mb-8">
+            <li>· Precision haircut</li>
+            <li>· Style consultation</li>
+            <li>· Wash &amp; finish</li>
+          </ul>
+          <div class="flex items-center justify-between pt-6 border-t border-smoke">
+            <span class="font-display text-2xl text-gold">$45</span>
+            <a href="#booking" class="text-xs uppercase tracking-[0.2em] text-bone/70 group-hover:text-gold">Book →</a>
+          </div>
+        </article>
+
+        <article class="service-card group p-10 border border-gold bg-coal relative reveal">
+          <span class="absolute top-0 right-6 -translate-y-1/2 bg-gold text-ink text-[10px] uppercase tracking-[0.3em] px-3 py-1">Most Popular</span>
+          <div class="text-gold mb-6">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M3 12h18M5 8h14M5 16h14" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl mb-3">The Signature</h3>
+          <p class="text-bone/60 text-sm leading-relaxed mb-6">Our most-requested 60-minute grooming ritual — haircut paired with a hot-towel treatment.</p>
+          <ul class="text-sm text-bone/70 space-y-2 mb-8">
+            <li>· Precision haircut</li>
+            <li>· Hot towel treatment</li>
+            <li>· Beard sculpt &amp; line-up</li>
+            <li>· Wash &amp; scalp massage</li>
+          </ul>
+          <div class="flex items-center justify-between pt-6 border-t border-smoke">
+            <span class="font-display text-2xl text-gold">$85</span>
+            <a href="#booking" class="text-xs uppercase tracking-[0.2em] text-bone/70 group-hover:text-gold">Book →</a>
+          </div>
+        </article>
+
+        <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
+          <div class="text-gold mb-6">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M12 2l2.5 6.5L21 10l-5 4.5L17 21l-5-3-5 3 1-6.5L3 10l6.5-1.5z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl mb-3">The Full Service</h3>
+          <p class="text-bone/60 text-sm leading-relaxed mb-6">A complete 90-minute grooming experience — head-to-neck care, finishing products included.</p>
+          <ul class="text-sm text-bone/70 space-y-2 mb-8">
+            <li>· Cut, wash &amp; scalp massage</li>
+            <li>· Hot towel &amp; straight-razor shave</li>
+            <li>· Beard sculpt &amp; conditioning</li>
+            <li>· Eyebrow &amp; ear detailing</li>
+          </ul>
+          <div class="flex items-center justify-between pt-6 border-t border-smoke">
+            <span class="font-display text-2xl text-gold">$130</span>
+            <a href="#booking" class="text-xs uppercase tracking-[0.2em] text-bone/70 group-hover:text-gold">Book →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HAIRCUT STYLES ============ -->
+  <section id="styles" class="py-28 lg:py-36 bg-coal">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16">
+        <div class="reveal">
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Style Library</p>
+          <h2 class="font-display text-4xl md:text-6xl">Signature Cuts</h2>
+        </div>
+        <p class="md:max-w-sm text-bone/60 leading-relaxed reveal">
+          A short selection of looks our barbers have mastered. Bring a reference,
+          or let us recommend one for your face shape and hair type.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <figure class="style-card group reveal">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Classic side part haircut" loading="lazy" />
+          <figcaption>
+            <span class="font-display text-xl">Classic Side Part</span>
+            <small>Timeless · Low maintenance</small>
+          </figcaption>
+        </figure>
+        <figure class="style-card group reveal">
+          <img src="https://images.unsplash.com/photo-1622285845703-89336bd3ba2a?auto=format&fit=crop&w=600&q=80" alt="Textured modern crop" loading="lazy" />
+          <figcaption>
+            <span class="font-display text-xl">Modern Textured Crop</span>
+            <small>Trendy · Versatile</small>
+          </figcaption>
+        </figure>
+        <figure class="style-card group reveal">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Skin fade with beard" loading="lazy" />
+          <figcaption>
+            <span class="font-display text-xl">Skin Fade &amp; Beard</span>
+            <small>Sharp · Polished</small>
+          </figcaption>
+        </figure>
+        <figure class="style-card group reveal">
+          <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=600&q=80" alt="Pompadour hairstyle" loading="lazy" />
+          <figcaption>
+            <span class="font-display text-xl">Pompadour</span>
+            <small>Bold · Voluminous</small>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BARBERS ============ -->
+  <section id="barbers" class="py-28 lg:py-36">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-20 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The Chair</p>
+        <h2 class="font-display text-4xl md:text-6xl">Meet Your Barbers</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <article class="barber-card text-center reveal">
+          <div class="barber-photo mb-6">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Marcus Reed, Master Barber" loading="lazy" />
+          </div>
+          <h3 class="font-display text-2xl">Marcus Reed</h3>
+          <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Master Barber · Founder</p>
+          <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+            Twelve years behind the chair. Specializes in classic cuts and traditional
+            straight-razor shaves.
+          </p>
+        </article>
+
+        <article class="barber-card text-center reveal">
+          <div class="barber-photo mb-6">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Elias Voss, Senior Stylist" loading="lazy" />
+          </div>
+          <h3 class="font-display text-2xl">Elias Voss</h3>
+          <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Senior Stylist</p>
+          <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+            Trained in London. Known for sharp fades, modern crops, and a calm hand
+            with first-timers.
+          </p>
+        </article>
+
+        <article class="barber-card text-center reveal">
+          <div class="barber-photo mb-6">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=500&q=80" alt="Jonas Kim, Grooming Specialist" loading="lazy" />
+          </div>
+          <h3 class="font-display text-2xl">Jonas Kim</h3>
+          <p class="text-gold text-xs uppercase tracking-[0.3em] mt-2">Grooming Specialist</p>
+          <p class="text-bone/60 text-sm mt-4 leading-relaxed max-w-xs mx-auto">
+            Beard sculptor and skincare devotee. If it grows on your face, he knows
+            exactly what to do with it.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING MENU ============ -->
+  <section id="pricing" class="py-28 lg:py-36 bg-coal">
+    <div class="max-w-5xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-16 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Menu</p>
+        <h2 class="font-display text-4xl md:text-6xl">Service &amp; Pricing</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-x-16 gap-y-10">
+        <!-- Column 1: Hair -->
+        <div class="reveal">
+          <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Hair</h3>
+          <dl class="space-y-5">
+            <div class="price-row">
+              <dt>Classic Haircut</dt><dd>$45</dd>
+            </div>
+            <div class="price-row">
+              <dt>Senior Stylist Cut</dt><dd>$65</dd>
+            </div>
+            <div class="price-row">
+              <dt>Master Barber Cut</dt><dd>$85</dd>
+            </div>
+            <div class="price-row">
+              <dt>Kids Cut <span class="text-bone/40 text-xs ml-2">(12 &amp; under)</span></dt><dd>$28</dd>
+            </div>
+            <div class="price-row">
+              <dt>Bang Trim / Neck Cleanup</dt><dd>$15</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Column 2: Beard & Treatments -->
+        <div class="reveal">
+          <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Beard &amp; Treatments</h3>
+          <dl class="space-y-5">
+            <div class="price-row">
+              <dt>Beard Trim &amp; Line-Up</dt><dd>$30</dd>
+            </div>
+            <div class="price-row">
+              <dt>Royal Hot-Towel Shave</dt><dd>$55</dd>
+            </div>
+            <div class="price-row">
+              <dt>Beard Conditioning Treatment</dt><dd>$25</dd>
+            </div>
+            <div class="price-row">
+              <dt>Scalp Massage <span class="text-bone/40 text-xs ml-2">(20 min)</span></dt><dd>$35</dd>
+            </div>
+            <div class="price-row">
+              <dt>Gray Blending</dt><dd>$40</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Column 1 row 2: Packages -->
+        <div class="reveal">
+          <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Packages</h3>
+          <dl class="space-y-5">
+            <div class="price-row">
+              <dt>The Essentials</dt><dd>$45</dd>
+            </div>
+            <div class="price-row">
+              <dt>The Signature</dt><dd>$85</dd>
+            </div>
+            <div class="price-row">
+              <dt>The Full Service</dt><dd>$130</dd>
+            </div>
+            <div class="price-row">
+              <dt>Groom's Day <span class="text-bone/40 text-xs ml-2">(wedding)</span></dt><dd>$180</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Column 2 row 2: Add-ons -->
+        <div class="reveal">
+          <h3 class="font-display text-2xl mb-6 pb-3 border-b border-gold/40">Add-Ons</h3>
+          <dl class="space-y-5">
+            <div class="price-row">
+              <dt>Eyebrow Detailing</dt><dd>$12</dd>
+            </div>
+            <div class="price-row">
+              <dt>Ear &amp; Nose Trim</dt><dd>$10</dd>
+            </div>
+            <div class="price-row">
+              <dt>Black Mask Treatment</dt><dd>$18</dd>
+            </div>
+            <div class="price-row">
+              <dt>Premium Product Finish</dt><dd>$8</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <p class="text-center text-bone/50 text-xs uppercase tracking-[0.25em] mt-16 reveal">
+        Walk-ins welcome · Subject to chair availability
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="py-28 lg:py-36">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-16 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Past Work</p>
+        <h2 class="font-display text-4xl md:text-6xl">From the Chair</h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <img class="gallery-img md:col-span-2 md:row-span-2" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80" alt="Mid-fade haircut with styled beard" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1593702295286-2bb99c4f4d2a?auto=format&fit=crop&w=500&q=80" alt="Textured crop haircut" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1635273051932-7e4b6f6c9b6d?auto=format&fit=crop&w=500&q=80" alt="Hot towel shave treatment" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=500&q=80" alt="Beard grooming detail" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=500&q=80" alt="Skin fade finish" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?auto=format&fit=crop&w=500&q=80" alt="Classic side part style" loading="lazy" />
+        <img class="gallery-img md:col-span-2" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80" alt="Barbershop interior detail" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING ============ -->
+  <section id="booking" class="py-28 lg:py-36 bg-coal">
+    <div class="max-w-3xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-14 reveal">
+        <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Reserve a Seat</p>
+        <h2 class="font-display text-4xl md:text-6xl">Walk-In or Book</h2>
+        <p class="text-bone/60 mt-6 max-w-md mx-auto">
+          Walk-ins are always welcome while chairs are open. To lock in your slot
+          and barber, send us a quick note below.
+        </p>
+      </div>
+
+      <form id="bookingForm" class="space-y-6 reveal" data-success="formSuccess" data-error="formError" novalidate>
+        <div class="grid md:grid-cols-2 gap-6">
+          <label class="field">
+            <span>Full Name</span>
+            <input required name="name" type="text" placeholder="Your name" autocomplete="name" />
+            <span class="form-error"></span>
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input required name="phone" type="tel" placeholder="(555) 123-4567" autocomplete="tel" />
+            <span class="form-error"></span>
+          </label>
+        </div>
+        <label class="field">
+          <span>Email</span>
+          <input required name="email" type="email" placeholder="you@example.com" autocomplete="email" />
+          <span class="form-error"></span>
+        </label>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <label class="field">
+            <span>Service</span>
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Classic Haircut — $45</option>
+              <option>The Essentials — $45</option>
+              <option>The Signature — $85</option>
+              <option>The Full Service — $130</option>
+              <option>Royal Hot-Towel Shave — $55</option>
+              <option>Beard Trim &amp; Line-Up — $30</option>
+            </select>
+            <span class="form-error"></span>
+          </label>
+          <label class="field">
+            <span>Preferred Barber</span>
+            <select name="barber">
+              <option value="">No preference</option>
+              <option>Marcus Reed</option>
+              <option>Elias Voss</option>
+              <option>Jonas Kim</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <label class="field">
+            <span>Preferred Date</span>
+            <input required name="date" type="date" />
+            <span class="form-error"></span>
+          </label>
+          <label class="field">
+            <span>Preferred Time</span>
+            <select name="time" required>
+              <option value="">Select a time</option>
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+            </select>
+            <span class="form-error"></span>
+          </label>
+        </div>
+
+        <label class="block">
+          <span class="block text-xs uppercase tracking-[0.2em] text-bone/60 mb-2">Notes <span class="text-bone/40">(optional)</span></span>
+          <textarea name="notes" rows="3" placeholder="Reference photos, allergies, anything we should know." class="w-full bg-ink border border-smoke focus:border-gold outline-none px-4 py-3 text-bone placeholder:text-bone/30 transition"></textarea>
+        </label>
+
+        <div class="flex items-start gap-3">
+          <input id="walkin" type="checkbox" name="walkin" class="mt-1 accent-gold" />
+          <label for="walkin" class="text-sm text-bone/70 leading-relaxed cursor-pointer">
+            I'll walk in — please notify me if a chair opens earlier.
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-gold w-full md:w-auto">
+          Request Appointment
+        </button>
+
+        <!-- Success / error messages -->
+        <div id="formSuccess" class="hidden success-banner">
+          Your request has been received. We'll confirm by phone or email shortly.
+        </div>
+        <div id="formError" class="hidden p-5 border border-red-500 text-red-400 text-sm">
+          Please fill in your name, contact, service, date, and time.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ SHARED FOOTER ============ -->
+  <div id="footer-root"></div>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>
