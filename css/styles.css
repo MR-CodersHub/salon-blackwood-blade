@@ -75,13 +75,13 @@ html {
 #nav.on-dark-hero .nav-link:hover {
   color: #c9a961 !important;
 }
-#nav.on-dark-hero #themeToggle,
-#nav.on-dark-hero #rtlToggle {
+#nav.on-dark-hero .theme-toggle,
+#nav.on-dark-hero .rtl-toggle {
   border-color: rgba(245, 245, 245, 0.3) !important;
   color: #f5f5f5 !important;
 }
-#nav.on-dark-hero #themeToggle:hover,
-#nav.on-dark-hero #rtlToggle:hover {
+#nav.on-dark-hero .theme-toggle:hover,
+#nav.on-dark-hero .rtl-toggle:hover {
   border-color: #c9a961 !important;
   color: #c9a961 !important;
 }
@@ -123,13 +123,13 @@ html[data-theme="light"] #nav:not(.on-dark-hero) .nav-link.active,
 html[data-theme="light"] #nav:not(.on-dark-hero) .nav-link:hover {
   color: #ab8537 !important;
 }
-html[data-theme="light"] #nav:not(.on-dark-hero) #themeToggle,
-html[data-theme="light"] #nav:not(.on-dark-hero) #rtlToggle {
+html[data-theme="light"] #nav:not(.on-dark-hero) .theme-toggle,
+html[data-theme="light"] #nav:not(.on-dark-hero) .rtl-toggle {
   border-color: rgba(215, 209, 197, 1) !important;
   color: #1c1b19 !important;
 }
-html[data-theme="light"] #nav:not(.on-dark-hero) #themeToggle:hover,
-html[data-theme="light"] #nav:not(.on-dark-hero) #rtlToggle:hover {
+html[data-theme="light"] #nav:not(.on-dark-hero) .theme-toggle:hover,
+html[data-theme="light"] #nav:not(.on-dark-hero) .rtl-toggle:hover {
   border-color: #ab8537 !important;
   color: #ab8537 !important;
 }
@@ -621,22 +621,25 @@ html[data-theme="light"] .page-hero .btn-outline:hover {
 /* ---------- Stats ---------- */
 .stat {
   text-align: center;
+  width: 100%;
 }
 .stat b {
   font-family: "Playfair Display", serif;
-  font-size: 3rem;
+  font-size: clamp(2rem, 5vw, 3.25rem);
   font-weight: 500;
   color: rgb(var(--c-gold));
   display: block;
-  line-height: 1;
+  line-height: 1.1;
 }
 .stat span {
   display: block;
-  margin-top: 0.6rem;
-  font-size: 0.7rem;
+  margin-top: 0.5rem;
+  font-size: clamp(0.65rem, 1.8vw, 0.75rem);
   text-transform: uppercase;
-  letter-spacing: 0.25em;
-  color: rgb(var(--c-bone) / 0.55);
+  letter-spacing: 0.16em;
+  color: rgb(var(--c-bone) / 0.65);
+  line-height: 1.35;
+  word-wrap: break-word;
 }
 
 /* ---------- Sidebar card ---------- */

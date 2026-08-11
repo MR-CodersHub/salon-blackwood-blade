@@ -33,12 +33,12 @@
 
   var toggles =
     '<div class="flex items-center gap-3">' +
-      '<button id="themeToggle" type="button" class="w-9 h-9 inline-flex items-center justify-center border border-smoke text-bone/80 hover:border-gold hover:text-gold transition" aria-label="Toggle dark / light theme">' +
+      '<button type="button" class="theme-toggle w-9 h-9 inline-flex items-center justify-center border border-smoke text-bone/80 hover:border-gold hover:text-gold transition" aria-label="Toggle dark / light theme">' +
         '<svg class="ico-sun hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>' +
         '<svg class="ico-moon hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>' +
       '</button>' +
-      '<button id="rtlToggle" type="button" class="h-9 px-3 inline-flex items-center gap-2 border border-smoke text-bone/80 text-xs uppercase tracking-[0.18em] hover:border-gold hover:text-gold transition" aria-pressed="false" aria-label="Toggle RTL layout">' +
-      '<span id="rtlLabel">RTL</span>' +
+      '<button type="button" class="rtl-toggle h-9 px-3 inline-flex items-center gap-2 border border-smoke text-bone/80 text-xs uppercase tracking-[0.18em] hover:border-gold hover:text-gold transition" aria-pressed="false" aria-label="Toggle RTL layout">' +
+      '<span class="rtl-label">RTL</span>' +
       '</button>' +
     '</div>';
 

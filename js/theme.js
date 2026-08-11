@@ -36,21 +36,28 @@
     paint();
   }
 
-  /* Reflect the active theme/direction on the toggle buttons */
+  /* Reflect the active theme/direction on all toggle buttons */
   function paint() {
     var t = current();
     var d = currentDir();
-    var sun = document.querySelector('#themeToggle .ico-sun');
-    var moon = document.querySelector('#themeToggle .ico-moon');
-    if (sun) sun.classList.toggle('hidden', t !== 'light');
-    if (moon) moon.classList.toggle('hidden', t !== 'dark');
-    var label = document.getElementById('rtlLabel');
-    if (label) label.textContent = d === 'ltr' ? 'RTL' : 'LTR';
-    var btn = document.getElementById('rtlToggle');
-    if (btn) btn.setAttribute('aria-pressed', d === 'rtl');
+
+    var themeBtns = document.querySelectorAll('.theme-toggle, #themeToggle');
+    themeBtns.forEach(function (btn) {
+      var sun = btn.querySelector('.ico-sun');
+      var moon = btn.querySelector('.ico-moon');
+      if (sun) sun.classList.toggle('hidden', t !== 'light');
+      if (moon) moon.classList.toggle('hidden', t !== 'dark');
+    });
+
+    var rtlBtns = document.querySelectorAll('.rtl-toggle, #rtlToggle');
+    rtlBtns.forEach(function (btn) {
+      btn.setAttribute('aria-pressed', d === 'rtl');
+      var label = btn.querySelector('.rtl-label, #rtlLabel');
+      if (label) label.textContent = d === 'ltr' ? 'RTL' : 'LTR';
+    });
   }
 
-  /* Apply the stored preference, or detect the system preference */
+  /* Apply stored preference or detect system preference */
   function init() {
     var stored = null;
     try { stored = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
@@ -70,21 +77,21 @@
     paint();
   }
 
-  /* Wire up the toggle buttons (they are injected by navbar.js) */
+  /* Wire up all toggle buttons (injected by navbar.js) */
   function attach() {
-    var themeBtn = document.getElementById('themeToggle');
-    if (themeBtn) {
-      themeBtn.addEventListener('click', function () {
+    var themeBtns = document.querySelectorAll('.theme-toggle, #themeToggle');
+    themeBtns.forEach(function (btn) {
+      btn.onclick = function () {
         applyTheme(current() === 'light' ? 'dark' : 'light');
-      });
-    }
+      };
+    });
 
-    var rtlBtn = document.getElementById('rtlToggle');
-    if (rtlBtn) {
-      rtlBtn.addEventListener('click', function () {
+    var rtlBtns = document.querySelectorAll('.rtl-toggle, #rtlToggle');
+    rtlBtns.forEach(function (btn) {
+      btn.onclick = function () {
         applyDir(currentDir() === 'rtl' ? 'ltr' : 'rtl');
-      });
-    }
+      };
+    });
 
     paint();
   }
