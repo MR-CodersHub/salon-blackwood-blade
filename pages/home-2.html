@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
 
   <script>
     tailwind.config = {
@@ -43,20 +43,20 @@
   <main>
 
     <!-- ============ HERO ============ -->
-    <section id="top" class="hero relative min-h-screen flex items-end overflow-hidden">
+    <section id="top" class="hero relative min-h-screen flex items-center justify-center overflow-hidden">
       <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=80')"></div>
       <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/40 to-ink"></div>
 
-      <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pb-24 pt-32 w-full">
+      <div class="relative max-w-5xl mx-auto px-6 lg:px-10 py-32 w-full text-center flex flex-col items-center justify-center">
         <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5 reveal">The Shave &amp; Beard Studio</p>
-        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl reveal">
+        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl mx-auto reveal">
           Where the <em class="text-gold not-italic">razor</em> still does the talking.
         </h1>
-        <p class="mt-7 max-w-xl text-bone/70 text-lg leading-relaxed reveal">
+        <p class="mt-7 max-w-xl mx-auto text-bone/70 text-lg leading-relaxed reveal">
           A niche studio inside Blackwood &amp; Blade, dedicated to one thing only:
           the traditional hot-towel shave and the art of a properly maintained beard.
         </p>
-        <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal">
+        <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4 reveal">
           <a href="service-details.html?id=royal-shave" class="btn btn-gold">Book the Shave</a>
           <a href="service-details.html?id=beard-sculpt" class="btn btn-outline">Beard Sculpting</a>
         </div>
@@ -78,44 +78,59 @@
         </div>
 
         <div class="grid md:grid-cols-3 gap-8">
-          <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
-            <div class="text-gold mb-6">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-                <path d="M4 16l8-8 8 8" />
-              </svg>
+          <article class="service-card group border border-smoke hover:border-gold transition reveal overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-coal">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Steamed hot towel prep" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             </div>
-            <h3 class="font-display text-2xl mb-3">Steam first</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">
-              Every shave begins with a steamed towel that softens the hair and opens
-              the pores. No pulling, no razor burn — just a clean pass.
-            </p>
+            <div class="p-8 flex-1 flex flex-col">
+              <div class="text-gold mb-5">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M4 16l8-8 8 8" />
+                </svg>
+              </div>
+              <h3 class="font-display text-2xl mb-3">Steam first</h3>
+              <p class="text-bone/60 text-sm leading-relaxed">
+                Every shave begins with a steamed towel that softens the hair and opens
+                the pores. No pulling, no razor burn — just a clean pass.
+              </p>
+            </div>
           </article>
 
-          <article class="service-card group p-10 border border-gold bg-coal relative reveal">
-            <span class="absolute top-0 right-6 -translate-y-1/2 bg-gold text-ink text-[10px] uppercase tracking-[0.3em] px-3 py-1">The Point</span>
-            <div class="text-gold mb-6">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-                <path d="M6 4l6 6 6-6M4 14h16M6 20h12" />
-              </svg>
+          <article class="service-card group border border-gold bg-coal relative reveal overflow-hidden flex flex-col">
+            <span class="absolute top-4 right-4 z-10 bg-gold text-ink text-[10px] uppercase tracking-[0.3em] px-3 py-1 font-semibold">The Point</span>
+            <div class="aspect-[16/10] overflow-hidden bg-coal">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80" alt="Straight razor blade shave" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             </div>
-            <h3 class="font-display text-2xl mb-3">A real razor</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">
-              Single-pass straight-razor work shaves at the true surface of the skin.
-              The close shave lasts days, not hours, and the skin stays calmer.
-            </p>
+            <div class="p-8 flex-1 flex flex-col">
+              <div class="text-gold mb-5">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M6 4l6 6 6-6M4 14h16M6 20h12" />
+                </svg>
+              </div>
+              <h3 class="font-display text-2xl mb-3">A real razor</h3>
+              <p class="text-bone/60 text-sm leading-relaxed">
+                Single-pass straight-razor work shaves at the true surface of the skin.
+                The close shave lasts days, not hours, and the skin stays calmer.
+              </p>
+            </div>
           </article>
 
-          <article class="service-card group p-10 border border-smoke hover:border-gold transition reveal">
-            <div class="text-gold mb-6">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
-                <path d="M4 5h16v14H4zM4 9h16" />
-              </svg>
+          <article class="service-card group border border-smoke hover:border-gold transition reveal overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-coal">
+              <img src="../assets/beard-trim.jpg" alt="Precision beard shaping and trim" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             </div>
-            <h3 class="font-display text-2xl mb-3">Beard structure</h3>
-            <p class="text-bone/60 text-sm leading-relaxed">
-              Trims are easy to get wrong and hard to undo. We shape to your face,
-              not to a trend — so the beard reads intentional, every single day.
-            </p>
+            <div class="p-8 flex-1 flex flex-col">
+              <div class="text-gold mb-5">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M4 5h16v14H4zM4 9h16" />
+                </svg>
+              </div>
+              <h3 class="font-display text-2xl mb-3">Beard structure</h3>
+              <p class="text-bone/60 text-sm leading-relaxed">
+                Trims are easy to get wrong and hard to undo. We shape to your face,
+                not to a trend — so the beard reads intentional, every single day.
+              </p>
+            </div>
           </article>
         </div>
       </div>
@@ -169,8 +184,8 @@
     <section class="py-24 lg:py-32">
       <div class="max-w-7xl mx-auto px-6 lg:px-10">
         <div class="text-center mb-16 reveal">
-          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">The House Line</p>
-          <h2 class="font-display text-4xl md:text-6xl">Take the chair home</h2>
+          <p class="text-gold text-sm uppercase tracking-[0.4em] mb-4">Grooming Essentials</p>
+          <h2 class="font-display text-4xl md:text-6xl">Signature Shave &amp; Beard Products</h2>
           <p class="text-bone/60 mt-6 max-w-md mx-auto">
             The same oils, balms and brushes we use in the studio — no shelf of
             mystery bottles.

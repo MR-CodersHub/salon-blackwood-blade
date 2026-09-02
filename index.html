@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0d'/%3E%3Cpath d='M10 7l6 6 6-6M8 17h16M10 25h12' stroke='%23c9a961' stroke-width='1.8' fill='none'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
 
   <!-- Tailwind config: bind our brand tokens to CSS variables (enables dark/light) -->
   <script>
@@ -48,21 +48,21 @@
   <div id="navbar-root"></div>
 
   <!-- ============ HERO ============ -->
-  <section id="top" class="hero relative min-h-screen flex items-end overflow-hidden">
+  <section id="top" class="hero relative min-h-screen flex items-center justify-center overflow-hidden">
     <!-- Background image -->
     <div class="hero-bg absolute inset-0 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80')"></div>
     <div class="hero-overlay absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/40 to-ink"></div>
 
-    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pb-24 pt-32 w-full">
+    <div class="relative max-w-5xl mx-auto px-6 lg:px-10 py-32 w-full text-center flex flex-col items-center justify-center">
       <p class="text-gold text-sm uppercase tracking-[0.4em] mb-5 reveal">Est. 2014 · Downtown</p>
-      <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl reveal">
+      <h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] max-w-4xl mx-auto reveal">
         The craft of a <em class="text-gold not-italic">clean</em> cut, refined.
       </h1>
-      <p class="mt-7 max-w-xl text-bone/70 text-lg leading-relaxed reveal">
+      <p class="mt-7 max-w-xl mx-auto text-bone/70 text-lg leading-relaxed reveal">
         A modern grooming salon for men who notice the details — precision haircuts,
         classic hot-towel shaves, and tailored packages from barbers who care.
       </p>
-      <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal">
+      <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4 reveal">
         <a href="#booking" class="btn btn-gold">Book an Appointment</a>
         <a href="#services" class="btn btn-outline">View Services</a>
       </div>
@@ -358,6 +358,7 @@
         <img class="gallery-img" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=500&q=80" alt="Skin fade finish" loading="lazy" />
         <img class="gallery-img" src="https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?auto=format&fit=crop&w=500&q=80" alt="Classic side part style" loading="lazy" />
         <img class="gallery-img md:col-span-2" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80" alt="Barbershop interior detail" loading="lazy" />
+        <img class="gallery-img" src="./assets/img.jpg" alt="Classic side part style" loading="lazy" />
       </div>
     </div>
   </section>
@@ -455,7 +456,7 @@
           </label>
         </div>
 
-        <button type="submit" class="btn btn-gold w-full md:w-auto">
+        <button type="submit" class="btn btn-gold w-full md:w-auto flex items-center mx-auto px-6">
           Request Appointment
         </button>
 

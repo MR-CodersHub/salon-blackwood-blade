@@ -32,36 +32,37 @@
   }
 
   var toggles =
-    '<div class="flex items-center gap-3">' +
-      '<button type="button" class="theme-toggle w-9 h-9 inline-flex items-center justify-center border border-smoke text-bone/80 hover:border-gold hover:text-gold transition" aria-label="Toggle dark / light theme">' +
+    '<div class="flex items-center gap-2 xl:gap-3 h-9 shrink-0">' +
+      '<button type="button" class="theme-toggle w-9 h-9 inline-flex items-center justify-center border border-smoke rounded-full text-bone/80 hover:border-gold hover:text-gold transition shrink-0" aria-label="Toggle dark / light theme">' +
         '<svg class="ico-sun hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>' +
         '<svg class="ico-moon hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>' +
       '</button>' +
-      '<button type="button" class="rtl-toggle h-9 px-3 inline-flex items-center gap-2 border border-smoke text-bone/80 text-xs uppercase tracking-[0.18em] hover:border-gold hover:text-gold transition" aria-pressed="false" aria-label="Toggle RTL layout">' +
+      '<button type="button" class="rtl-toggle h-9 px-2.5 xl:px-3 inline-flex items-center gap-1.5 xl:gap-2 border border-smoke rounded-full text-bone/80 text-[11px] xl:text-xs uppercase tracking-[0.14em] xl:tracking-[0.18em] hover:border-gold hover:text-gold transition shrink-0 whitespace-nowrap" aria-pressed="false" aria-label="Toggle RTL layout">' +
       '<span class="rtl-label">RTL</span>' +
       '</button>' +
     '</div>';
 
   var navHtml =
     '<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">' +
-      '<nav class="max-w-7xl mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">' +
-        '<a href="' + base + 'index.html#top" class="font-display text-2xl tracking-wider text-bone">' +
-          'Blackwood <span class="text-gold">&amp;</span> Blade' +
+      '<nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 py-4 lg:py-5 flex items-center justify-between gap-3 xl:gap-6">' +
+        '<a href="' + base + 'index.html#top" class="font-display text-lg lg:text-xl xl:text-2xl tracking-wide xl:tracking-wider text-bone inline-flex items-center gap-2.5 xl:gap-3 h-9 leading-none whitespace-nowrap shrink-0">' +
+          '<img src="' + base + 'assets/logo.png" alt="Blackwood & Blade Logo" class="h-8 lg:h-8.5 xl:h-9 w-auto object-contain shrink-0" />' +
+          '<span>Blackwood <span class="text-gold">&amp;</span> Blade</span>' +
         '</a>' +
-        '<ul class="hidden md:flex items-center gap-8 text-sm uppercase tracking-[0.18em] text-bone/80">' +
+        '<ul class="hidden lg:flex items-center gap-3.5 xl:gap-7 text-xs xl:text-sm uppercase tracking-[0.1em] xl:tracking-[0.18em] text-bone/80 h-9 shrink-0 whitespace-nowrap">' +
           links.map(function (l) {
-            return '<li><a href="' + l.href + '" class="' + linkClass(l.id) + ' hover:text-gold transition">' + l.label + '</a></li>';
+            return '<li class="h-full flex items-center"><a href="' + l.href + '" class="' + linkClass(l.id) + ' inline-flex items-center h-full whitespace-nowrap hover:text-gold transition">' + l.label + '</a></li>';
           }).join('') +
         '</ul>' +
-        '<div class="hidden md:flex items-center gap-5">' +
+        '<div class="hidden lg:flex items-center gap-2.5 xl:gap-4 h-9 shrink-0">' +
           toggles +
           '<a href="' + base + 'pages/booking.html" class="nav-book-btn">Book a Seat</a>' +
         '</div>' +
-        '<button id="menuToggle" class="md:hidden text-bone" aria-label="Open menu">' +
+        '<button id="menuToggle" class="lg:hidden text-bone w-9 h-9 inline-flex items-center justify-center shrink-0" aria-label="Open menu">' +
           '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>' +
         '</button>' +
       '</nav>' +
-      '<div id="mobileMenu" class="md:hidden hidden bg-coal border-t border-smoke">' +
+      '<div id="mobileMenu" class="lg:hidden hidden bg-coal border-t border-smoke">' +
         '<ul class="flex flex-col px-6 py-6 gap-4 text-sm uppercase tracking-[0.18em]">' +
           links.map(function (l) {
             return '<li><a href="' + l.href + '" class="' + linkClass(l.id) + ' block hover:text-gold">' + l.label + '</a></li>';

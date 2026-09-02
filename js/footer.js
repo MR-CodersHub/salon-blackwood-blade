@@ -31,12 +31,13 @@
   ];
   var html =
     '<footer class="py-16 bg-ink border-t border-smoke">' +
-      '<div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-4 gap-10">' +
-        '<div class="md:col-span-1">' +
-          '<a href="' + base + 'index.html#top" class="font-display text-2xl text-bone">' +
-            'Blackwood <span class="text-gold">&amp;</span> Blade' +
+      '<div class="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-10">' +
+        '<div class="md:col-span-3 lg:col-span-1">' +
+          '<a href="' + base + 'index.html#top" class="font-display text-2xl text-bone inline-flex items-center gap-3">' +
+            '<img src="' + base + 'assets/logo.png" alt="Blackwood & Blade Logo" class="h-9 w-auto object-contain shrink-0" />' +
+            '<span>Blackwood <span class="text-gold">&amp;</span> Blade</span>' +
           '</a>' +
-          '<p class="text-bone/50 text-sm mt-4 leading-relaxed max-w-xs">' +
+          '<p class="text-bone/50 text-sm mt-4 leading-relaxed max-w-md lg:max-w-xs">' +
             'A modern grooming salon for men who notice the details. Precision cuts, classic shaves, and a chair worth sitting in.' +
           '</p>' +
           '<div class="flex gap-5 mt-6 text-bone/60">' +

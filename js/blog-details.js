@@ -52,11 +52,11 @@
       : p.image;
 
     return (
-      '<div class="max-w-3xl mx-auto">' +
+      '<div class="max-w-3xl mx-auto text-center flex flex-col items-center justify-center">' +
         '<a href="blog.html" class="inline-block text-xs uppercase tracking-[0.25em] text-bone/50 hover:text-gold transition mb-8">&larr; Back to Journal</a>' +
         '<p class="text-gold text-sm uppercase tracking-[0.4em] mb-5">' + p.category + '</p>' +
-        '<h1 class="font-display text-4xl md:text-6xl leading-[1.05]">' + p.title + '</h1>' +
-        '<div class="flex flex-wrap items-center gap-x-6 gap-y-2 mt-8 text-sm text-bone/50">' +
+        '<h1 class="font-display text-4xl md:text-6xl leading-[1.05] mx-auto">' + p.title + '</h1>' +
+        '<div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-8 text-sm text-bone/50">' +
           '<span>By <span class="text-bone/80">' + p.author + '</span></span>' +
           '<span>·</span><span>' + p.date + '</span>' +
           '<span>·</span><span>' + p.readTime + '</span>' +

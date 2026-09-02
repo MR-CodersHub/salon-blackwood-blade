@@ -38,6 +38,13 @@ html[data-theme="light"] .text-ink {
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 ::selection {
@@ -91,16 +98,26 @@ html {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.5rem 1.25rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
   border: 1px solid #c9a961 !important;
   color: #c9a961 !important;
   background: transparent !important;
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   text-transform: uppercase;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: all 0.3s ease;
   font-family: inherit;
-  line-height: 1.2;
+  line-height: 1;
+}
+@media (min-width: 1280px) {
+  .nav-book-btn {
+    padding: 0 1.25rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+  }
 }
 .nav-book-btn:hover {
   background: #c9a961 !important;
@@ -217,26 +234,28 @@ html[data-theme="light"] .hero .text-gold,
 html[data-theme="light"] .page-hero .text-gold {
   color: #c9a961 !important;
 }
-html[data-theme="light"] .hero .btn-gold,
-html[data-theme="light"] .page-hero .btn-gold {
+.hero .btn-gold,
+.page-hero .btn-gold {
   background-color: #c9a961 !important;
   color: #0d0d0d !important;
   border-color: transparent !important;
 }
-html[data-theme="light"] .hero .btn-gold:hover,
-html[data-theme="light"] .page-hero .btn-gold:hover {
+.hero .btn-gold:hover,
+.page-hero .btn-gold:hover {
   background-color: #d8c08a !important;
   color: #0d0d0d !important;
 }
-html[data-theme="light"] .hero .btn-outline,
-html[data-theme="light"] .page-hero .btn-outline {
-  border-color: rgba(245, 245, 245, 0.3) !important;
+.hero .btn-outline,
+.page-hero .btn-outline {
+  border-color: rgba(245, 245, 245, 0.4) !important;
   color: #f5f5f5 !important;
+  background-color: transparent !important;
 }
-html[data-theme="light"] .hero .btn-outline:hover,
-html[data-theme="light"] .page-hero .btn-outline:hover {
+.hero .btn-outline:hover,
+.page-hero .btn-outline:hover {
   border-color: #c9a961 !important;
   color: #c9a961 !important;
+  background-color: transparent !important;
 }
 
 /* ---------- Inner-page hero ---------- */
@@ -292,7 +311,7 @@ html[data-theme="light"] .page-hero .btn-outline:hover {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  padding: 1rem 2rem;
+  padding: 1rem 1rem;
   border: 1px solid transparent;
   transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
   cursor: pointer;
@@ -403,8 +422,8 @@ html[data-theme="light"] .page-hero .btn-outline:hover {
 .style-card figcaption {
   position: absolute;
   inset: auto 0 0 0;
+  color: white;
   padding: 1.25rem 1.25rem 1rem;
-  background: linear-gradient(to top, rgb(var(--c-ink) / 0.95) 0%, rgb(var(--c-ink) / 0) 100%);
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
