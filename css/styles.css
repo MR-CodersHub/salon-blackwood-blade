@@ -101,8 +101,8 @@ body {
   height: 2.25rem;
   padding: 0 0.9rem;
   border: 1px solid #c9a961 !important;
-  color: #c9a961 !important;
-  background: transparent !important;
+  color: #0d0d0d !important;
+  background: #c9a961 !important;
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -120,7 +120,7 @@ body {
   }
 }
 .nav-book-btn:hover {
-  background: #c9a961 !important;
+  background: #ab8537 !important;
   color: #0d0d0d !important;
   border-color: #c9a961 !important;
 }
